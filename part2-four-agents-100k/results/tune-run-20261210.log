@@ -1,0 +1,260 @@
+##### tune-run старт 2026-12-10T12:09:33+02:00
+##### РУКА G: GGML_VK_ALLOW_GRAPHICS_QUEUE=1, MTP 2
+  [12:09:44] рука gq: pid 1393526
+  идентичность: OK
+===== accbench lp-gq-m2 2026-12-10T12:09:44 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 382 tg=65.6 draft=244/277
+  lp[ 1] short  tokens= 384 tg=63.2 draft=238/290
+  lp[ 2] short  tokens= 381 tg=59.6 draft=227/310
+  lp[ 3] short  tokens= 380 tg=56.7 draft=221/322
+  lp[ 4] short  tokens= 383 tg=62.4 draft=236/291
+  lp[ 5] short  tokens= 382 tg=57.0 draft=220/324
+  lp[ 6] short  tokens=  88 tg=55.8 draft=50/74
+  lp[ 7] short  tokens= 184 tg=66.1 draft=117/134
+  lp[ 8] short  tokens= 359 tg=44.2 draft=157/402
+  lp[ 9] short  tokens= 384 tg=45.1 draft=168/428
+  lp[10] short  tokens= 384 tg=66.3 draft=248/270
+  lp[11] short  tokens= 379 tg=56.6 draft=218/328
+  lp[12] short  tokens= 384 tg=63.5 draft=241/282
+  lp[13] short  tokens= 349 tg=56.9 draft=219/326
+  lp[14] short  tokens= 384 tg=61.2 draft=232/302
+  lp[15] short  tokens= 380 tg=64.8 draft=242/280
+  lp[16] short  tokens= 334 tg=51.6 draft=174/318
+  lp[17] short  tokens= 384 tg=58.7 draft=227/310
+  lp[18] ctx8K  tokens= 384 tg=56.6 draft=225/316
+  lp[19] ctx16K tokens= 379 tg=60.6 draft=236/284
+  lp[20] ctx32K tokens= 384 tg=53.2 draft=221/322
+  lp[21] ctx8K  tokens= 384 tg=54.8 draft=220/324
+  lp[22] ctx16K tokens= 384 tg=57.3 draft=230/304
+  lp[23] ctx32K tokens= 384 tg=60.3 draft=243/280
+===== сохранено: /home/user/flashnext-qsa/acc-lp-gq-m2.json
+===== agentbench gq-m2 2026-12-10T12:14:02 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== dconc: 1 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc1-s0                  ttft=  0.36  prompt_n=111     cache_n=13      pp=347     pred_n=400   tg=57.0   wall=7.36    gap_max=0.05  length
+  -> 1 потоков: 400 ток, окно генерации 7.0 с, суммарно 57.1 ток/с, на поток 57.1
+== dconc: 2 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc2-s0                  ttft=  0.63  prompt_n=60      cache_n=64      pp=104     pred_n=400   tg=43.8   wall=9.74    gap_max=0.09  length
+  dconc2-s1                  ttft=  0.72  prompt_n=111     cache_n=13      pp=170     pred_n=400   tg=46.8   wall=9.26    gap_max=0.07  length
+  -> 2 потоков: 800 ток, окно генерации 9.1 с, суммарно 87.8 ток/с, на поток 43.9
+== dconc: 3 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc3-s0                  ttft=  0.76  prompt_n=111     cache_n=13      pp=175     pred_n=400   tg=33.0   wall=12.85   gap_max=0.11  length
+  dconc3-s1                  ttft=  0.65  prompt_n=59      cache_n=64      pp=109     pred_n=400   tg=34.1   wall=12.34   gap_max=0.11  length
+  dconc3-s2                  ttft=  0.65  prompt_n=60      cache_n=64      pp=108     pred_n=400   tg=33.9   wall=12.42   gap_max=0.11  length
+  -> 3 потоков: 1200 ток, окно генерации 12.1 с, суммарно 99.2 ток/с, на поток 33.1
+== dconc: 4 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc4-s0                  ttft=  0.77  prompt_n=62      cache_n=64      pp=100     pred_n=400   tg=29.2   wall=14.42   gap_max=0.12  length
+  dconc4-s1                  ttft=  0.89  prompt_n=110     cache_n=13      pp=151     pred_n=400   tg=28.7   wall=14.78   gap_max=0.10  length
+  dconc4-s2                  ttft=  0.77  prompt_n=61      cache_n=64      pp=93      pred_n=400   tg=29.5   wall=14.29   gap_max=0.12  length
+  dconc4-s3                  ttft=  0.77  prompt_n=61      cache_n=64      pp=96      pred_n=400   tg=30.8   wall=13.71   gap_max=0.12  length
+  -> 4 потоков: 1600 ток, окно генерации 13.9 с, суммарно 115.2 ток/с, на поток 28.8
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 23.21  prompt_n=24474   cache_n=64      pp=1061    pred_n=256   tg=52.1   wall=28.10   gap_max=0.07  length
+  depth-32K-next             ttft=  0.26  prompt_n=32      cache_n=24793   pp=138     pred_n=114   tg=45.2   wall=2.76    gap_max=0.05  stop
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=126.88  prompt_n=101289  cache_n=64      pp=800     pred_n=256   tg=52.6   wall=131.73  gap_max=0.07  length
+  depth-128K-next            ttft=  0.35  prompt_n=32      cache_n=101608  pp=117     pred_n=93    tg=47.3   wall=2.30    gap_max=0.05  stop
+===== сохранено: /home/user/flashnext-qsa/agentbench-gq-m2.json
+##### РУКА M3: MTP глубины 3 (голова 1207), без очереди графики
+  [12:17:45] рука m3: pid 1393804
+  идентичность: OK
+===== accbench lp-m3 2026-12-10T12:17:45 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 381 tg=68.2 draft=268/343
+  lp[ 1] short  tokens= 384 tg=66.0 draft=264/354
+  lp[ 2] short  tokens= 381 tg=53.4 draft=231/453
+  lp[ 3] short  tokens= 380 tg=56.5 draft=243/418
+  lp[ 4] short  tokens= 381 tg=67.3 draft=266/348
+  lp[ 5] short  tokens= 384 tg=57.8 draft=244/416
+  lp[ 6] short  tokens=  91 tg=50.4 draft=53/111
+  lp[ 7] short  tokens= 184 tg=70.5 draft=130/162
+  lp[ 8] short  tokens= 326 tg=43.2 draft=164/486
+  lp[ 9] short  tokens= 384 tg=41.5 draft=179/611
+  lp[10] short  tokens= 384 tg=70.8 draft=275/322
+  lp[11] short  tokens= 381 tg=57.7 draft=244/416
+  lp[12] short  tokens= 384 tg=66.7 draft=267/345
+  lp[13] short  tokens= 369 tg=53.7 draft=232/452
+  lp[14] short  tokens= 384 tg=61.1 draft=252/390
+  lp[15] short  tokens= 370 tg=67.9 draft=261/336
+  lp[16] short  tokens= 253 tg=51.7 draft=148/312
+  lp[17] short  tokens= 384 tg=64.2 draft=261/365
+  lp[18] ctx8K  tokens= 384 tg=56.9 draft=247/407
+  lp[19] ctx16K tokens= 375 tg=62.6 draft=257/351
+  lp[20] ctx32K tokens= 384 tg=53.8 draft=244/417
+  lp[21] ctx8K  tokens= 384 tg=58.4 draft=251/394
+  lp[22] ctx16K tokens= 384 tg=63.3 draft=265/351
+  lp[23] ctx32K tokens= 384 tg=65.8 draft=274/327
+===== сохранено: /home/user/flashnext-qsa/acc-lp-m3.json
+===== agentbench m3-depth 2026-12-10T12:21:55 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== dconc: 1 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc1-s0                  ttft=  0.36  prompt_n=112     cache_n=13      pp=345     pred_n=400   tg=55.0   wall=7.61    gap_max=0.05  length
+  -> 1 потоков: 400 ток, окно генерации 7.3 с, суммарно 55.2 ток/с, на поток 55.2
+== dconc: 2 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc2-s0                  ttft=  0.63  prompt_n=60      cache_n=64      pp=105     pred_n=400   tg=41.4   wall=10.26   gap_max=0.10  length
+  dconc2-s1                  ttft=  0.73  prompt_n=111     cache_n=13      pp=170     pred_n=400   tg=42.2   wall=10.18   gap_max=0.08  length
+  -> 2 потоков: 800 ток, окно генерации 9.6 с, суммарно 83.1 ток/с, на поток 41.5
+== dconc: 3 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc3-s0                  ttft=  0.67  prompt_n=60      cache_n=64      pp=104     pred_n=400   tg=33.6   wall=12.56   gap_max=0.10  length
+  dconc3-s1                  ttft=  0.67  prompt_n=63      cache_n=64      pp=113     pred_n=400   tg=33.1   wall=12.72   gap_max=0.10  length
+  dconc3-s2                  ttft=  0.77  prompt_n=111     cache_n=13      pp=173     pred_n=400   tg=32.8   wall=12.94   gap_max=0.10  length
+  -> 3 потоков: 1200 ток, окно генерации 12.2 с, суммарно 98.6 ток/с, на поток 32.9
+== dconc: 4 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc4-s0                  ttft=  0.77  prompt_n=61      cache_n=64      pp=93      pred_n=400   tg=28.8   wall=14.62   gap_max=0.14  length
+  dconc4-s1                  ttft=  0.77  prompt_n=61      cache_n=64      pp=95      pred_n=400   tg=31.3   wall=13.51   gap_max=0.14  length
+  dconc4-s2                  ttft=  0.87  prompt_n=111     cache_n=13      pp=156     pred_n=400   tg=28.9   wall=14.70   gap_max=0.14  length
+  dconc4-s3                  ttft=  0.77  prompt_n=60      cache_n=64      pp=96      pred_n=400   tg=28.5   wall=14.78   gap_max=0.14  length
+  -> 4 потоков: 1600 ток, окно генерации 14.0 с, суммарно 114.2 ток/с, на поток 28.6
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 22.47  prompt_n=24475   cache_n=64      pp=1096    pred_n=256   tg=52.0   wall=27.37   gap_max=0.07  length
+  depth-32K-next             ttft=  0.26  prompt_n=32      cache_n=24794   pp=140     pred_n=128   tg=44.9   wall=3.09    gap_max=0.05  length
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=123.78  prompt_n=101289  cache_n=64      pp=820     pred_n=256   tg=47.7   wall=129.13  gap_max=0.08  length
+  depth-128K-next            ttft=  0.36  prompt_n=32      cache_n=101608  pp=117     pred_n=128   tg=45.1   wall=3.18    gap_max=0.06  length
+== depth: свежий контекст 192K, один поток ==
+  depth-192K                 ttft=260.86  prompt_n=175894  cache_n=64      pp=677     pred_n=256   tg=51.6   wall=265.81  gap_max=0.09  length
+  depth-192K-next            ttft=  0.43  prompt_n=32      cache_n=176213  pp=103     pred_n=128   tg=39.2   wall=3.68    gap_max=0.07  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-m3-depth.json
+===== agentbench m3-deep 2026-12-10T12:29:53 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== deep: 4 агентов x ~120K контекста, приход с шагом 20.0 с, 4 ходов по ~2K новых токенов ==
+  deep-a3-t0                 ttft=127.18  prompt_n=99705   cache_n=13      pp=791     pred_n=300   tg=1.1    wall=392.00  gap_max=3.72  length
+  deep-a1-t0                 ttft=264.74  prompt_n=108480  cache_n=64      pp=410     pred_n=300   tg=1.3    wall=494.81  gap_max=3.61  length
+  deep-a3-t1                 ttft= 10.60  prompt_n=1493    cache_n=100017  pp=183     pred_n=300   tg=2.4    wall=136.24  gap_max=3.84  length
+  deep-a0-t0                 ttft=429.17  prompt_n=119583  cache_n=64      pp=279     pred_n=300   tg=1.8    wall=592.52  gap_max=3.84  length
+  deep-a1-t1                 ttft= 16.02  prompt_n=2052    cache_n=108540  pp=160     pred_n=300   tg=4.5    wall=82.57   gap_max=3.53  length
+  deep-a2-t0                 ttft=542.66  prompt_n=112410  cache_n=64      pp=687     pred_n=300   tg=13.4   wall=565.05  gap_max=3.09  length
+  deep-a3-t2                 ttft=  3.80  prompt_n=1976    cache_n=101809  pp=541     pred_n=300   tg=15.6   wall=23.00   gap_max=2.60  length
+  deep-a0-t1                 ttft=  3.30  prompt_n=1560    cache_n=119946  pp=500     pred_n=300   tg=16.5   wall=21.41   gap_max=2.39  length
+  deep-a1-t2                 ttft=  2.66  prompt_n=1187    cache_n=110891  pp=478     pred_n=300   tg=14.3   wall=23.61   gap_max=3.60  length
+  deep-a2-t1                 ttft=  3.02  prompt_n=1424    cache_n=112773  pp=495     pred_n=300   tg=12.1   wall=27.78   gap_max=3.60  length
+  deep-a3-t3                 ttft=  3.00  prompt_n=1428    cache_n=104084  pp=500     pred_n=300   tg=16.0   wall=21.71   gap_max=3.60  length
+  deep-a0-t2                 ttft=  5.33  prompt_n=2191    cache_n=121805  pp=439     pred_n=300   tg=13.6   wall=27.32   gap_max=3.58  length
+  deep-a1-t3                 ttft=  3.85  prompt_n=1828    cache_n=112377  pp=498     pred_n=300   tg=13.4   wall=26.15   gap_max=3.58  length
+  deep-a3-t4                 ttft=  7.86  prompt_n=1537    cache_n=105811  pp=217     pred_n=300   tg=16.7   wall=25.78   gap_max=3.42  length
+  deep-a0-t3                 ttft=  4.19  prompt_n=1979    cache_n=124295  pp=494     pred_n=300   tg=21.4   wall=18.14   gap_max=2.86  length
+  deep-a2-t2                 ttft=  8.58  prompt_n=2419    cache_n=114496  pp=315     pred_n=300   tg=13.5   wall=30.75   gap_max=3.42  length
+  deep-a1-t4                 ttft=  3.58  prompt_n=1790    cache_n=114504  pp=526     pred_n=300   tg=17.4   wall=20.72   gap_max=3.06  length
+  deep-a0-t4                 ttft=  3.91  prompt_n=1518    cache_n=126573  pp=500     pred_n=300   tg=29.2   wall=14.15   gap_max=3.06  length
+  deep-a2-t3                 ttft=  3.68  prompt_n=1884    cache_n=117214  pp=530     pred_n=300   tg=43.3   wall=10.59   gap_max=0.13  length
+  deep-a2-t4                 ttft=  5.55  prompt_n=2110    cache_n=119397  pp=545     pred_n=300   tg=64.1   wall=10.22   gap_max=0.08  length
+  deep-a0  первый ход: TTFT 429.17 (prompt_n 119583, pp 279) | след. ходы: TTFT медиана 4.19 макс 5.33 | генерация на глубине: 16.5 13.6 21.4 29.2 ток/с | gap_max 3.84
+  deep-a1  первый ход: TTFT 264.74 (prompt_n 108480, pp 410) | след. ходы: TTFT медиана 3.85 макс 16.02 | генерация на глубине: 4.5 14.3 13.4 17.4 ток/с | gap_max 3.61
+  deep-a2  первый ход: TTFT 542.66 (prompt_n 112410, pp 687) | след. ходы: TTFT медиана 5.55 макс 8.58 | генерация на глубине: 12.1 13.5 43.3 64.1 ток/с | gap_max 3.60
+  deep-a3  первый ход: TTFT 127.18 (prompt_n 99705, pp 791) | след. ходы: TTFT медиана 7.86 макс 10.60 | генерация на глубине: 2.4 15.6 16.0 16.7 ток/с | gap_max 3.84
+  -> 4 агентов закончили за 684.4 с
+===== сохранено: /home/user/flashnext-qsa/agentbench-m3-deep.json
+##### КОНТРОЛЬ: MTP 2 (как в deep-run), dconc + depth тем же сценарием
+  [12:41:31] рука m2: pid 1394093
+  идентичность: OK
+===== agentbench m2-ctrl 2026-12-10T12:41:31 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== dconc: 1 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc1-s0                  ttft=  0.34  prompt_n=111     cache_n=13      pp=348     pred_n=400   tg=61.9   wall=6.79    gap_max=0.05  length
+  -> 1 потоков: 400 ток, окно генерации 6.4 с, суммарно 62.0 ток/с, на поток 62.0
+== dconc: 2 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc2-s0                  ttft=  0.61  prompt_n=60      cache_n=64      pp=104     pred_n=400   tg=45.5   wall=9.37    gap_max=0.09  length
+  dconc2-s1                  ttft=  0.70  prompt_n=112     cache_n=13      pp=172     pred_n=400   tg=45.6   wall=9.45    gap_max=0.07  length
+  -> 2 потоков: 800 ток, окно генерации 8.8 с, суммарно 91.3 ток/с, на поток 45.6
+== dconc: 3 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc3-s0                  ttft=  0.77  prompt_n=61      cache_n=64      pp=85      pred_n=400   tg=32.8   wall=12.93   gap_max=0.11  length
+  dconc3-s1                  ttft=  0.88  prompt_n=125     cache_n=0       pp=157     pred_n=400   tg=33.3   wall=12.87   gap_max=0.08  length
+  dconc3-s2                  ttft=  0.77  prompt_n=60      cache_n=64      pp=85      pred_n=400   tg=32.5   wall=13.05   gap_max=0.11  length
+  -> 3 потоков: 1200 ток, окно генерации 12.3 с, суммарно 97.7 ток/с, на поток 32.6
+== dconc: 4 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc4-s0                  ttft=  0.93  prompt_n=59      cache_n=64      pp=69      pred_n=400   tg=29.1   wall=14.63   gap_max=0.14  length
+  dconc4-s1                  ttft=  0.93  prompt_n=61      cache_n=64      pp=74      pred_n=400   tg=29.9   wall=14.27   gap_max=0.13  length
+  dconc4-s2                  ttft=  1.05  prompt_n=124     cache_n=0       pp=133     pred_n=400   tg=28.4   wall=15.09   gap_max=0.14  length
+  dconc4-s3                  ttft=  0.93  prompt_n=60      cache_n=64      pp=71      pred_n=400   tg=29.5   wall=14.47   gap_max=0.14  length
+  -> 4 потоков: 1600 ток, окно генерации 14.0 с, суммарно 113.9 ток/с, на поток 28.5
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 22.43  prompt_n=24472   cache_n=64      pp=1096    pred_n=256   tg=53.8   wall=27.17   gap_max=0.06  length
+  depth-32K-next             ttft=  0.26  prompt_n=32      cache_n=24791   pp=141     pred_n=99    tg=52.1   wall=2.14    gap_max=0.05  stop
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=123.49  prompt_n=101289  cache_n=64      pp=822     pred_n=256   tg=48.2   wall=128.78  gap_max=0.07  length
+  depth-128K-next            ttft=  0.35  prompt_n=32      cache_n=101608  pp=118     pred_n=128   tg=47.2   wall=3.04    gap_max=0.05  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-m2-ctrl.json
+##### СРАВНЕНИЯ lp (база: MTP 2 = acc-lp-m2)
+сравнение acc-lp-m0-a.json  vs  acc-lp-m2.json
+  [ 0] short  совпало  113 из  382  расхождение: разрыв вероятностей у развилки 0.465 нат
+  [ 1] short  совпало   52 из  384  расхождение: разрыв вероятностей у развилки 0.440 нат
+  [ 2] short  совпало  102 из  381  расхождение: разрыв вероятностей у развилки 1.942 нат
+  [ 3] short  совпало   20 из  380  расхождение: разрыв вероятностей у развилки 0.445 нат
+  [ 4] short  совпало  127 из  383  расхождение: разрыв вероятностей у развилки 0.147 нат
+  [ 5] short  совпало   23 из  382  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 6] short  совпало    4 из  122  расхождение: разрыв вероятностей у развилки 0.059 нат
+  [ 7] short  совпало  120 из  201  расхождение: разрыв вероятностей у развилки 0.423 нат
+  [ 8] short  совпало   11 из  359  расхождение: разрыв вероятностей у развилки 0.247 нат
+  [ 9] short  совпало   13 из  384  расхождение: разрыв вероятностей у развилки 0.423 нат
+  [10] short  совпало  328 из  384  расхождение: разрыв вероятностей у развилки 0.096 нат
+  [11] short  совпало   18 из  384  расхождение: разрыв вероятностей у развилки 0.200 нат
+  [12] short  совпало  125 из  384  расхождение: разрыв вероятностей у развилки 0.258 нат
+  [13] short  совпало   28 из  349  расхождение: разрыв вероятностей у развилки 0.694 нат
+  [14] short  совпало  122 из  384  расхождение: разрыв вероятностей у развилки 0.140 нат
+  [15] short  совпало  120 из  380  расхождение: разрыв вероятностей у развилки 0.155 нат
+  [16] short  совпало    3 из  334  расхождение: разрыв вероятностей у развилки 0.273 нат
+  [17] short  совпало    9 из  384  расхождение: разрыв вероятностей у развилки 0.207 нат
+  [18] ctx8K  совпало  239 из  384  расхождение: разрыв вероятностей у развилки 0.008 нат
+  [19] ctx16K совпало   80 из  379  расхождение: разрыв вероятностей у развилки 0.402 нат
+  [20] ctx32K совпало   76 из  384  расхождение: разрыв вероятностей у развилки 0.443 нат
+  [21] ctx8K  совпало    9 из  384  расхождение: разрыв вероятностей у развилки 0.304 нат
+  [22] ctx16K совпало   35 из  384  расхождение: разрыв вероятностей у развилки 0.100 нат
+  [23] ctx32K совпало  156 из  384  расхождение: разрыв вероятностей у развилки 0.908 нат
+  итог: полностью одинаковых ответов 0/24, совпавший префикс 1933/8640 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.2286, макс 0.4538
+  прибл. KL по top-5: среднее 0.00385, p99 0.07236, макс 0.69790
+  развилки: 24, разрыв у развилки (нат): 0.008 0.059 0.096 0.100 0.140 0.147 0.155 0.200 0.207 0.247 0.258 0.273 0.304 0.402 0.423 0.423 0.440 0.443 0.445 0.465 0.694 0.908 1.942; вне top-5: 1
+сравнение acc-lp-m2.json  vs  acc-lp-gq-m2.json
+  [ 0] short  совпало  382 из  382
+  [ 1] short  совпало  384 из  384
+  [ 2] short  совпало  381 из  381
+  [ 3] short  совпало  380 из  380
+  [ 4] short  совпало  383 из  383
+  [ 5] short  совпало  382 из  382
+  [ 6] short  совпало   88 из   88
+  [ 7] short  совпало  184 из  184
+  [ 8] short  совпало  359 из  359
+  [ 9] short  совпало  384 из  384
+  [10] short  совпало  384 из  384
+  [11] short  совпало  379 из  379
+  [12] short  совпало  384 из  384
+  [13] short  совпало  349 из  349
+  [14] short  совпало  384 из  384
+  [15] short  совпало  380 из  380
+  [16] short  совпало  334 из  334
+  [17] short  совпало  384 из  384
+  [18] ctx8K  совпало  384 из  384
+  [19] ctx16K совпало  379 из  379
+  [20] ctx32K совпало  384 из  384
+  [21] ctx8K  совпало  384 из  384
+  [22] ctx16K совпало  384 из  384
+  [23] ctx32K совпало  384 из  384
+  итог: полностью одинаковых ответов 24/24, совпавший префикс 8584/8584 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0000, макс 0.0000
+  прибл. KL по top-5: среднее 0.00000, p99 0.00000, макс 0.00000
+  развилки: 0, разрыв у развилки (нат): -
+сравнение acc-lp-m0-a.json  vs  acc-lp-m3.json
+  [ 0] short  совпало  148 из  381  расхождение: разрыв вероятностей у развилки 2.024 нат
+  [ 1] short  совпало   49 из  384  расхождение: разрыв вероятностей у развилки 0.518 нат
+  [ 2] short  совпало   36 из  381  расхождение: разрыв вероятностей у развилки 0.567 нат
+  [ 3] short  совпало   36 из  380  расхождение: разрыв вероятностей у развилки 0.224 нат
+  [ 4] short  совпало  173 из  381  расхождение: разрыв вероятностей у развилки 0.025 нат
+  [ 5] short  совпало   23 из  384  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 6] short  совпало    4 из  122  расхождение: разрыв вероятностей у развилки 0.059 нат
+  [ 7] short  совпало  120 из  201  расхождение: разрыв вероятностей у развилки 0.423 нат
+  [ 8] short  совпало   11 из  349  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 9] short  совпало   13 из  384  расхождение: разрыв вероятностей у развилки 0.423 нат
+  [10] short  совпало  187 из  384  расхождение: разрыв вероятностей у развилки 0.315 нат
+  [11] short  совпало   18 из  384  расхождение: разрыв вероятностей у развилки 0.200 нат
+  [12] short  совпало  125 из  384  расхождение: разрыв вероятностей у развилки 0.258 нат
+  [13] short  совпало   55 из  369  расхождение: разрыв вероятностей у развилки 0.033 нат
+  [14] short  совпало  122 из  384  расхождение: разрыв вероятностей у развилки 0.140 нат
+  [15] short  совпало  120 из  380  расхождение: разрыв вероятностей у развилки 0.155 нат
+  [16] short  совпало    3 из  262  расхождение: разрыв вероятностей у развилки 0.273 нат
+  [17] short  совпало   16 из  384  расхождение: разрыв вероятностей у развилки 0.092 нат
+  [18] ctx8K  совпало  187 из  384  расхождение: разрыв вероятностей у развилки 0.655 нат
+  [19] ctx16K совпало  175 из  375  расхождение: разрыв вероятностей у развилки 0.819 нат
+  [20] ctx32K совпало   44 из  384  расхождение: разрыв вероятностей у развилки 0.302 нат
+  [21] ctx8K  совпало   12 из  384  расхождение: разрыв вероятностей у развилки 0.082 нат
+  [22] ctx16K совпало  124 из  384  расхождение: разрыв вероятностей у развилки 0.466 нат
+  [23] ctx32K совпало  187 из  384  расхождение: разрыв вероятностей у развилки 0.101 нат
+  итог: полностью одинаковых ответов 0/24, совпавший префикс 1988/8573 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.2175, макс 0.5304
+  прибл. KL по top-5: среднее 0.00310, p99 0.07429, макс 0.21109
+  развилки: 24, разрыв у развилки (нат): 0.025 0.033 0.059 0.082 0.092 0.101 0.140 0.155 0.200 0.224 0.258 0.273 0.302 0.315 0.423 0.423 0.466 0.518 0.567 0.655 0.819 2.024; вне top-5: 2
+##### DONE 2026-12-10T12:44:57+02:00

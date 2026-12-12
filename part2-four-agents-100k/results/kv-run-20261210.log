@@ -1,0 +1,298 @@
+##### kv-run старт 2026-12-10T12:45:01+02:00
+##### РУКА 1: кэш K и V в q8_0, MTP выкл — точность
+  [12:45:10] рука kv8m0: pid 1394294
+  идентичность: OK
+  [kv8 старт] GTT: 54 GiB, RAM avail: 68 GiB, сбросов GPU: 0
+===== accbench lp-kv8-m0 2026-12-10T12:45:10 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 381 tg=41.8 draft=None/None
+  lp[ 1] short  tokens= 384 tg=41.7 draft=None/None
+  lp[ 2] short  tokens= 379 tg=41.8 draft=None/None
+  lp[ 3] short  tokens= 384 tg=41.7 draft=None/None
+  lp[ 4] short  tokens= 383 tg=41.8 draft=None/None
+  lp[ 5] short  tokens= 384 tg=41.7 draft=None/None
+  lp[ 6] short  tokens= 132 tg=41.5 draft=None/None
+  lp[ 7] short  tokens= 186 tg=41.8 draft=None/None
+  lp[ 8] short  tokens= 356 tg=41.5 draft=None/None
+  lp[ 9] short  tokens= 384 tg=41.6 draft=None/None
+  lp[10] short  tokens= 384 tg=41.8 draft=None/None
+  lp[11] short  tokens= 384 tg=41.7 draft=None/None
+  lp[12] short  tokens= 384 tg=41.8 draft=None/None
+  lp[13] short  tokens= 362 tg=41.7 draft=None/None
+  lp[14] short  tokens= 383 tg=41.7 draft=None/None
+  lp[15] short  tokens= 381 tg=41.8 draft=None/None
+  lp[16] short  tokens= 262 tg=41.6 draft=None/None
+  lp[17] short  tokens= 376 tg=41.7 draft=None/None
+  lp[18] ctx8K  tokens= 384 tg=40.3 draft=None/None
+  lp[19] ctx16K tokens= 345 tg=39.3 draft=None/None
+  lp[20] ctx32K tokens= 384 tg=37.9 draft=None/None
+  lp[21] ctx8K  tokens= 384 tg=40.2 draft=None/None
+  lp[22] ctx16K tokens= 384 tg=39.6 draft=None/None
+  lp[23] ctx32K tokens= 384 tg=38.0 draft=None/None
+===== сохранено: /home/user/flashnext-qsa/acc-lp-kv8-m0.json
+===== accbench niah-kv8-m0 2026-12-10T12:50:13 | build b13134-a32279c8b | slots 4
+== niah 32K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=32799 cache_n=13 wall=32.8s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2049 cache_n=30764 wall=6.4s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=30765 wall=6.5s
+== niah 64K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=64607 cache_n=13 wall=69.3s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2049 cache_n=62572 wall=7.1s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2046 cache_n=62573 wall=7.0s
+== niah 128K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=109175 cache_n=13 wall=126.2s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=107140 wall=7.9s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2043 cache_n=107143 wall=7.8s
+== niah 192K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=174023 cache_n=13 wall=232.6s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2052 cache_n=171988 wall=9.4s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2040 cache_n=171992 wall=9.1s
+===== сохранено: /home/user/flashnext-qsa/acc-niah-kv8-m0.json
+===== accbench niahpar-kv8-m0 2026-12-10T12:58:56 | build b13134-a32279c8b | slots 4
+== niahpar: 4 агентов одновременно, у каждого свой стог ~120K и 16 своих иголок; вопрос: 8 своих + 2 несуществующих ==
+  агент 0: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=118883 время 536s
+  агент 1: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=109476 время 534s
+  агент 2: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=94059 время 537s
+  агент 3: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=112748 время 532s
+===== сохранено: /home/user/flashnext-qsa/acc-niahpar-kv8-m0.json
+== скорость kv8 без MTP ==
+===== agentbench kv8-m0-depth 2026-12-10T13:07:53 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 20.38  prompt_n=24526   cache_n=13      pp=1206    pred_n=256   tg=40.0   wall=26.75   gap_max=0.05  length
+  depth-32K-next             ttft=  0.25  prompt_n=32      cache_n=24794   pp=149     pred_n=128   tg=39.8   wall=3.44    gap_max=0.03  length
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=110.93  prompt_n=101339  cache_n=13      pp=915     pred_n=256   tg=37.7   wall=117.70  gap_max=0.05  length
+  depth-128K-next            ttft=  0.32  prompt_n=32      cache_n=101607  pp=131     pred_n=95    tg=37.7   wall=2.82    gap_max=0.03  stop
+== depth: свежий контекст 192K, один поток ==
+  depth-192K                 ttft=231.68  prompt_n=175945  cache_n=13      pp=761     pred_n=256   tg=34.3   wall=239.12  gap_max=0.05  length
+  depth-192K-next            ttft=  0.39  prompt_n=32      cache_n=176213  pp=118     pred_n=128   tg=34.3   wall=4.10    gap_max=0.03  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-kv8-m0-depth.json
+===== agentbench kv8-m0-deep 2026-12-10T13:14:29 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== deep: 4 агентов x ~120K контекста, приход с шагом 20.0 с, 4 ходов по ~2K новых токенов ==
+  deep-a3-t0                 ttft=118.61  prompt_n=99705   cache_n=13      pp=847     pred_n=300   tg=0.8    wall=483.83  gap_max=3.68  length
+  deep-a0-t0                 ttft=255.12  prompt_n=119582  cache_n=64      pp=469     pred_n=300   tg=1.0    wall=547.62  gap_max=3.68  length
+  deep-a1-t0                 ttft=384.00  prompt_n=108482  cache_n=64      pp=696     pred_n=300   tg=2.0    wall=533.08  gap_max=3.28  length
+  deep-a2-t0                 ttft=494.87  prompt_n=112408  cache_n=64      pp=814     pred_n=300   tg=12.4   wall=519.06  gap_max=2.80  length
+  deep-a3-t1                 ttft=  2.58  prompt_n=1494    cache_n=100017  pp=603     pred_n=300   tg=12.4   wall=26.77   gap_max=2.80  length
+  deep-a0-t1                 ttft=  2.80  prompt_n=1560    cache_n=119945  pp=587     pred_n=300   tg=12.1   wall=27.43   gap_max=2.89  length
+  deep-a1-t1                 ttft=  3.20  prompt_n=1749    cache_n=108845  pp=572     pred_n=300   tg=11.7   wall=28.75   gap_max=3.30  length
+  deep-a2-t1                 ttft=  2.52  prompt_n=1425    cache_n=112771  pp=588     pred_n=300   tg=11.8   wall=27.84   gap_max=3.30  length
+  deep-a3-t2                 ttft=  3.22  prompt_n=1976    cache_n=101810  pp=633     pred_n=300   tg=11.3   wall=29.63   gap_max=3.30  length
+  deep-a0-t2                 ttft=  4.17  prompt_n=2191    cache_n=121804  pp=543     pred_n=300   tg=12.0   wall=29.01   gap_max=3.18  length
+  deep-a1-t2                 ttft=  2.26  prompt_n=1187    cache_n=110893  pp=560     pred_n=300   tg=11.4   wall=28.44   gap_max=3.18  length
+  deep-a2-t2                 ttft=  4.24  prompt_n=2419    cache_n=114495  pp=585     pred_n=300   tg=11.8   wall=29.53   gap_max=3.15  length
+  deep-a3-t3                 ttft=  2.52  prompt_n=1428    cache_n=104085  pp=590     pred_n=300   tg=11.5   wall=28.57   gap_max=3.15  length
+  deep-a0-t3                 ttft=  3.56  prompt_n=1979    cache_n=124294  pp=579     pred_n=300   tg=11.9   wall=28.67   gap_max=2.89  length
+  deep-a1-t3                 ttft=  3.27  prompt_n=1828    cache_n=112379  pp=585     pred_n=300   tg=12.1   wall=27.95   gap_max=2.89  length
+  deep-a2-t3                 ttft=  3.22  prompt_n=1884    cache_n=117213  pp=605     pred_n=300   tg=12.2   wall=27.76   gap_max=2.66  length
+  deep-a3-t4                 ttft=  2.64  prompt_n=1537    cache_n=105812  pp=606     pred_n=300   tg=11.6   wall=28.41   gap_max=3.18  length
+  deep-a0-t4                 ttft=  2.82  prompt_n=1518    cache_n=126572  pp=566     pred_n=300   tg=13.0   wall=25.81   gap_max=3.18  length
+  deep-a1-t4                 ttft=  3.06  prompt_n=1790    cache_n=114506  pp=614     pred_n=300   tg=15.5   wall=22.31   gap_max=3.18  length
+  deep-a2-t4                 ttft=  3.81  prompt_n=2110    cache_n=119396  pp=569     pred_n=300   tg=21.2   wall=17.89   gap_max=0.08  length
+  deep-a0  первый ход: TTFT 255.12 (prompt_n 119582, pp 469) | след. ходы: TTFT медиана 3.56 макс 4.17 | генерация на глубине: 12.1 12.0 11.9 13.0 ток/с | gap_max 3.68
+  deep-a1  первый ход: TTFT 384.00 (prompt_n 108482, pp 696) | след. ходы: TTFT медиана 3.20 макс 3.27 | генерация на глубине: 11.7 11.4 12.1 15.5 ток/с | gap_max 3.30
+  deep-a2  первый ход: TTFT 494.87 (prompt_n 112408, pp 814) | след. ходы: TTFT медиана 3.81 макс 4.24 | генерация на глубине: 11.8 11.8 12.2 21.2 ток/с | gap_max 3.30
+  deep-a3  первый ход: TTFT 118.61 (prompt_n 99705, pp 847) | след. ходы: TTFT медиана 2.64 макс 3.22 | генерация на глубине: 12.4 11.3 11.5 11.6 ток/с | gap_max 3.68
+  -> 4 агентов закончили за 662.1 с
+===== сохранено: /home/user/flashnext-qsa/agentbench-kv8-m0-deep.json
+  [kv8 после 4x120K] GTT: 56 GiB, RAM avail: 55 GiB, сбросов GPU: 0
+##### РУКА 2: кэш q8_0 + MTP 2 — скорость
+  [13:25:41] рука kv8m2: pid 1394733
+  идентичность: OK
+===== agentbench kv8-m2-warm 2026-12-10T13:25:42 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== dconc: 1 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc1-s0                  ttft=  0.34  prompt_n=111     cache_n=13      pp=348     pred_n=400   tg=64.3   wall=6.55    gap_max=0.04  length
+  -> 1 потоков: 400 ток, окно генерации 6.2 с, суммарно 64.5 ток/с, на поток 64.5
+== dconc: 2 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc2-s0                  ttft=  0.60  prompt_n=60      cache_n=64      pp=105     pred_n=400   tg=43.5   wall=9.78    gap_max=0.09  length
+  dconc2-s1                  ttft=  0.70  prompt_n=111     cache_n=13      pp=171     pred_n=400   tg=46.7   wall=9.24    gap_max=0.07  length
+  -> 2 потоков: 800 ток, окно генерации 9.2 с, суммарно 87.1 ток/с, на поток 43.6
+== dconc: 3 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc3-s0                  ttft=  0.57  prompt_n=60      cache_n=64      pp=113     pred_n=400   tg=32.9   wall=12.71   gap_max=0.11  length
+  dconc3-s1                  ttft=  0.57  prompt_n=60      cache_n=64      pp=117     pred_n=400   tg=32.4   wall=12.88   gap_max=0.11  length
+  dconc3-s2                  ttft=  0.68  prompt_n=123     cache_n=0       pp=202     pred_n=400   tg=32.6   wall=12.91   gap_max=0.09  length
+  -> 3 потоков: 1200 ток, окно генерации 12.3 с, суммарно 97.5 ток/с, на поток 32.5
+== dconc: 4 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc4-s0                  ttft=  1.12  prompt_n=124     cache_n=0       pp=124     pred_n=400   tg=30.7   wall=14.13   gap_max=0.10  length
+  dconc4-s1                  ttft=  1.00  prompt_n=60      cache_n=64      pp=66      pred_n=400   tg=29.2   wall=14.68   gap_max=0.12  length
+  dconc4-s2                  ttft=  1.00  prompt_n=61      cache_n=64      pp=68      pred_n=400   tg=29.5   wall=14.51   gap_max=0.12  length
+  dconc4-s3                  ttft=  1.00  prompt_n=60      cache_n=64      pp=65      pred_n=400   tg=28.8   wall=14.87   gap_max=0.12  length
+  -> 4 потоков: 1600 ток, окно генерации 13.9 с, суммарно 115.4 ток/с, на поток 28.8
+===== сохранено: /home/user/flashnext-qsa/agentbench-kv8-m2-warm.json
+===== agentbench kv8-m2-depth 2026-12-10T13:26:26 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 22.43  prompt_n=24475   cache_n=64      pp=1093    pred_n=256   tg=53.3   wall=27.21   gap_max=0.05  length
+  depth-32K-next             ttft=  0.26  prompt_n=32      cache_n=24794   pp=138     pred_n=128   tg=48.8   wall=2.86    gap_max=0.05  length
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=123.60  prompt_n=101289  cache_n=64      pp=821     pred_n=256   tg=56.5   wall=128.11  gap_max=0.07  length
+  depth-128K-next            ttft=  0.35  prompt_n=32      cache_n=101608  pp=119     pred_n=128   tg=45.6   wall=3.14    gap_max=0.05  length
+== depth: свежий контекст 192K, один поток ==
+  depth-192K                 ttft=260.72  prompt_n=175893  cache_n=64      pp=676     pred_n=256   tg=50.8   wall=265.74  gap_max=0.07  length
+  depth-192K-next            ttft=  0.43  prompt_n=32      cache_n=176212  pp=104     pred_n=128   tg=44.3   wall=3.30    gap_max=0.05  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-kv8-m2-depth.json
+===== agentbench kv8-m2-deep 2026-12-10T13:33:37 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== deep: 4 агентов x ~120K контекста, приход с шагом 20.0 с, 4 ходов по ~2K новых токенов ==
+  deep-a3-t0                 ttft=127.13  prompt_n=99705   cache_n=13      pp=791     pred_n=300   tg=0.9    wall=464.47  gap_max=4.45  length
+  deep-a2-t0                 ttft=272.18  prompt_n=112409  cache_n=64      pp=414     pred_n=300   tg=1.1    wall=540.26  gap_max=4.19  length
+  deep-a1-t0                 ttft=417.19  prompt_n=108481  cache_n=64      pp=260     pred_n=300   tg=2.0    wall=566.99  gap_max=3.66  length
+  deep-a3-t1                 ttft= 13.27  prompt_n=1494    cache_n=100017  pp=152     pred_n=300   tg=5.2    wall=70.61   gap_max=3.66  length
+  deep-a0-t0                 ttft=577.77  prompt_n=119582  cache_n=64      pp=207     pred_n=300   tg=12.7   wall=601.28  gap_max=3.06  length
+  deep-a2-t1                 ttft=  2.96  prompt_n=1425    cache_n=112772  pp=505     pred_n=300   tg=12.9   wall=26.19   gap_max=3.06  length
+  deep-a1-t1                 ttft=  3.65  prompt_n=1749    cache_n=108844  pp=499     pred_n=300   tg=13.4   wall=25.93   gap_max=3.43  length
+  deep-a3-t2                 ttft=  3.72  prompt_n=1976    cache_n=101810  pp=550     pred_n=300   tg=13.9   wall=25.17   gap_max=3.43  length
+  deep-a0-t1                 ttft=  3.09  prompt_n=1560    cache_n=119945  pp=526     pred_n=300   tg=13.6   wall=25.01   gap_max=3.43  length
+  deep-a2-t2                 ttft=  5.13  prompt_n=2419    cache_n=114496  pp=485     pred_n=300   tg=13.9   wall=26.66   gap_max=3.53  length
+  deep-a1-t2                 ttft=  2.58  prompt_n=1187    cache_n=110892  pp=487     pred_n=300   tg=13.6   wall=24.62   gap_max=3.53  length
+  deep-a3-t3                 ttft=  2.92  prompt_n=1428    cache_n=104085  pp=512     pred_n=300   tg=13.0   wall=25.96   gap_max=3.53  length
+  deep-a0-t2                 ttft=  4.84  prompt_n=2191    cache_n=121804  pp=465     pred_n=300   tg=14.0   wall=26.25   gap_max=3.12  length
+  deep-a2-t3                 ttft=  3.79  prompt_n=1884    cache_n=117214  pp=517     pred_n=300   tg=13.8   wall=25.39   gap_max=3.36  length
+  deep-a1-t3                 ttft=  3.75  prompt_n=1828    cache_n=112378  pp=506     pred_n=300   tg=13.5   wall=25.93   gap_max=3.43  length
+  deep-a3-t4                 ttft=  3.02  prompt_n=1537    cache_n=105812  pp=529     pred_n=300   tg=12.9   wall=26.13   gap_max=3.43  length
+  deep-a0-t3                 ttft=  3.99  prompt_n=1979    cache_n=124294  pp=512     pred_n=300   tg=16.0   wall=22.71   gap_max=3.43  length
+  deep-a2-t4                 ttft=  4.67  prompt_n=2110    cache_n=119397  pp=466     pred_n=300   tg=17.1   wall=22.12   gap_max=2.84  length
+  deep-a1-t4                 ttft=  3.50  prompt_n=1790    cache_n=114505  pp=532     pred_n=300   tg=21.2   wall=17.58   gap_max=2.52  length
+  deep-a0-t4                 ttft=  3.59  prompt_n=1518    cache_n=126572  pp=516     pred_n=300   tg=51.1   wall=9.44    gap_max=0.11  length
+  deep-a0  первый ход: TTFT 577.77 (prompt_n 119582, pp 207) | след. ходы: TTFT медиана 3.99 макс 4.84 | генерация на глубине: 13.6 14.0 16.0 51.1 ток/с | gap_max 3.43
+  deep-a1  первый ход: TTFT 417.19 (prompt_n 108481, pp 260) | след. ходы: TTFT медиана 3.65 макс 3.75 | генерация на глубине: 13.4 13.6 13.5 21.2 ток/с | gap_max 3.66
+  deep-a2  первый ход: TTFT 272.18 (prompt_n 112409, pp 414) | след. ходы: TTFT медиана 4.67 макс 5.13 | генерация на глубине: 12.9 13.9 13.8 17.1 ток/с | gap_max 4.19
+  deep-a3  первый ход: TTFT 127.13 (prompt_n 99705, pp 791) | след. ходы: TTFT медиана 3.72 макс 13.27 | генерация на глубине: 5.2 13.9 13.0 12.9 ток/с | gap_max 4.45
+  -> 4 агентов закончили за 684.7 с
+===== сохранено: /home/user/flashnext-qsa/agentbench-kv8-m2-deep.json
+===== accbench niahpar-kv8-m2 2026-12-10T13:45:03 | build b13134-a32279c8b | slots 4
+== niahpar: 4 агентов одновременно, у каждого свой стог ~120K и 16 своих иголок; вопрос: 8 своих + 2 несуществующих ==
+  агент 0: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=118919 время 572s
+  агент 1: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=109512 время 570s
+  агент 2: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=94082 время 274s
+  агент 3: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=112771 время 427s
+===== сохранено: /home/user/flashnext-qsa/acc-niahpar-kv8-m2.json
+  [kv8+MTP после 4x120K] GTT: 62 GiB, RAM avail: 52 GiB, сбросов GPU: 0
+##### РУКА 3: только V в q8_0 (K остаётся f16), MTP выкл — точность
+  [13:54:44] рука kvv8m0: pid 1395045
+  идентичность: OK
+===== accbench lp-kvv8-m0 2026-12-10T13:54:45 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 380 tg=42.2 draft=None/None
+  lp[ 1] short  tokens= 384 tg=42.0 draft=None/None
+  lp[ 2] short  tokens= 369 tg=41.9 draft=None/None
+  lp[ 3] short  tokens= 378 tg=41.9 draft=None/None
+  lp[ 4] short  tokens= 384 tg=42.1 draft=None/None
+  lp[ 5] short  tokens= 382 tg=41.9 draft=None/None
+  lp[ 6] short  tokens=  86 tg=41.7 draft=None/None
+  lp[ 7] short  tokens= 186 tg=42.4 draft=None/None
+  lp[ 8] short  tokens= 353 tg=41.7 draft=None/None
+  lp[ 9] short  tokens= 384 tg=41.7 draft=None/None
+  lp[10] short  tokens= 384 tg=42.1 draft=None/None
+  lp[11] short  tokens= 384 tg=41.9 draft=None/None
+  lp[12] short  tokens= 384 tg=42.0 draft=None/None
+  lp[13] short  tokens= 338 tg=42.0 draft=None/None
+  lp[14] short  tokens= 383 tg=42.0 draft=None/None
+  lp[15] short  tokens= 368 tg=42.0 draft=None/None
+  lp[16] short  tokens= 281 tg=41.9 draft=None/None
+  lp[17] short  tokens= 382 tg=41.9 draft=None/None
+  lp[18] ctx8K  tokens= 384 tg=40.1 draft=None/None
+  lp[19] ctx16K tokens= 346 tg=38.9 draft=None/None
+  lp[20] ctx32K tokens= 384 tg=37.0 draft=None/None
+  lp[21] ctx8K  tokens= 384 tg=39.9 draft=None/None
+  lp[22] ctx16K tokens= 384 tg=39.5 draft=None/None
+  lp[23] ctx32K tokens= 384 tg=37.6 draft=None/None
+===== сохранено: /home/user/flashnext-qsa/acc-lp-kvv8-m0.json
+===== accbench niah-kvv8-m0 2026-12-10T13:59:56 | build b13134-a32279c8b | slots 4
+== niah 128K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=109175 cache_n=13 wall=176.8s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=107140 wall=10.2s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2043 cache_n=107143 wall=10.0s
+== niah 192K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=174023 cache_n=13 wall=368.3s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2052 cache_n=171988 wall=12.9s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2040 cache_n=171992 wall=12.6s
+===== сохранено: /home/user/flashnext-qsa/acc-niah-kvv8-m0.json
+##### возврат: f16, MTP 2
+  [14:09:58] рука m2: pid 1395303
+  идентичность: OK
+##### СРАВНЕНИЯ (база: f16 без MTP, прогон A; шум = A против B)
+сравнение acc-lp-m0-a.json  vs  acc-lp-m0-b.json
+  [ 0] short  совпало  194 из  382  расхождение: разрыв вероятностей у развилки 0.171 нат
+  [ 1] short  совпало  384 из  384
+  [ 2] short  совпало  381 из  381
+  [ 3] short  совпало  378 из  378
+  [ 4] short  совпало  381 из  381
+  [ 5] short  совпало  378 из  378
+  [ 6] short  совпало   15 из  122  расхождение: разрыв вероятностей у развилки 0.351 нат
+  [ 7] short  совпало  201 из  201
+  [ 8] short  совпало  349 из  349
+  [ 9] short  совпало  384 из  384
+  [10] short  совпало  384 из  384
+  [11] short  совпало  384 из  384
+  [12] short  совпало  384 из  384
+  [13] short  совпало  347 из  347
+  [14] short  совпало  383 из  383
+  [15] short  совпало  380 из  380
+  [16] short  совпало  262 из  262
+  [17] short  совпало  380 из  380
+  [18] ctx8K  совпало  384 из  384
+  [19] ctx16K совпало  363 из  363
+  [20] ctx32K совпало  384 из  384
+  [21] ctx8K  совпало  384 из  384
+  [22] ctx16K совпало  384 из  384
+  [23] ctx32K совпало  384 из  384
+  итог: полностью одинаковых ответов 22/24, совпавший префикс 8232/8527 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0041, макс 0.1540
+  прибл. KL по top-5: среднее 0.00003, p99 0.00016, макс 0.03346
+  развилки: 2, разрыв у развилки (нат): 0.171 0.351
+сравнение acc-lp-m0-a.json  vs  acc-lp-kv8-m0.json
+  [ 0] short  совпало  113 из  381  расхождение: разрыв вероятностей у развилки 0.465 нат
+  [ 1] short  совпало  191 из  384  расхождение: разрыв вероятностей у развилки 0.387 нат
+  [ 2] short  совпало   36 из  381  расхождение: разрыв вероятностей у развилки 0.567 нат
+  [ 3] short  совпало   53 из  384  расхождение: разрыв вероятностей у развилки 0.287 нат
+  [ 4] short  совпало  127 из  383  расхождение: разрыв вероятностей у развилки 0.147 нат
+  [ 5] short  совпало   23 из  384  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 6] short  совпало    0 из  132  расхождение: разрыв вероятностей у развилки 0.590 нат
+  [ 7] short  совпало    3 из  201  расхождение: разрыв вероятностей у развилки 0.891 нат
+  [ 8] short  совпало   11 из  356  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 9] short  совпало   13 из  384  расхождение: разрыв вероятностей у развилки 0.423 нат
+  [10] short  совпало  384 из  384
+  [11] short  совпало   36 из  384  расхождение: разрыв вероятностей у развилки 0.031 нат
+  [12] short  совпало  173 из  384  расхождение: разрыв вероятностей у развилки 0.645 нат
+  [13] short  совпало   55 из  362  расхождение: разрыв вероятностей у развилки 0.033 нат
+  [14] short  совпало    5 из  383  расхождение: разрыв вероятностей у развилки 0.845 нат
+  [15] short  совпало   26 из  381  расхождение: разрыв вероятностей у развилки 0.067 нат
+  [16] short  совпало   25 из  262  расхождение: разрыв вероятностей у развилки 0.083 нат
+  [17] short  совпало    9 из  380  расхождение: разрыв вероятностей у развилки 0.207 нат
+  [18] ctx8K  совпало   50 из  384  расхождение: разрыв вероятностей у развилки 0.019 нат
+  [19] ctx16K совпало   19 из  363  расхождение: разрыв вероятностей у развилки 0.192 нат
+  [20] ctx32K совпало   12 из  384  расхождение: разрыв вероятностей у развилки 0.157 нат
+  [21] ctx8K  совпало    9 из  384  расхождение: разрыв вероятностей у развилки 0.304 нат
+  [22] ctx16K совпало   18 из  384  расхождение: разрыв вероятностей у развилки 0.348 нат
+  [23] ctx32K совпало  156 из  384  расхождение: разрыв вероятностей у развилки 0.908 нат
+  итог: полностью одинаковых ответов 1/24, совпавший префикс 1547/8573 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.2392, макс 0.5188
+  прибл. KL по top-5: среднее 0.00411, p99 0.08159, макс 0.27745
+  развилки: 23, разрыв у развилки (нат): 0.019 0.031 0.033 0.067 0.083 0.147 0.157 0.192 0.207 0.287 0.304 0.348 0.387 0.423 0.465 0.567 0.590 0.645 0.845 0.891 0.908; вне top-5: 2
+сравнение acc-lp-m0-a.json  vs  acc-lp-kvv8-m0.json
+  [ 0] short  совпало  113 из  381  расхождение: разрыв вероятностей у развилки 0.465 нат
+  [ 1] short  совпало   49 из  384  расхождение: разрыв вероятностей у развилки 0.518 нат
+  [ 2] short  совпало    9 из  381  расхождение: разрыв вероятностей у развилки 0.232 нат
+  [ 3] short  совпало   20 из  378  расхождение: разрыв вероятностей у развилки 0.445 нат
+  [ 4] short  совпало   29 из  384  расхождение: разрыв вероятностей у развилки 0.468 нат
+  [ 5] short  совпало   23 из  382  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 6] short  совпало   15 из  122  расхождение: разрыв вероятностей у развилки 0.351 нат
+  [ 7] short  совпало    3 из  201  расхождение: разрыв вероятностей у развилки 0.891 нат
+  [ 8] short  совпало   11 из  353  расхождение: разрыв вероятностей у развилки вне top-5 (!)
+  [ 9] short  совпало   13 из  384  расхождение: разрыв вероятностей у развилки 0.423 нат
+  [10] short  совпало  187 из  384  расхождение: разрыв вероятностей у развилки 0.315 нат
+  [11] short  совпало   36 из  384  расхождение: разрыв вероятностей у развилки 0.031 нат
+  [12] short  совпало   17 из  384  расхождение: разрыв вероятностей у развилки 0.332 нат
+  [13] short  совпало   30 из  347  расхождение: разрыв вероятностей у развилки 0.463 нат
+  [14] short  совпало  122 из  383  расхождение: разрыв вероятностей у развилки 0.140 нат
+  [15] short  совпало  120 из  380  расхождение: разрыв вероятностей у развилки 0.155 нат
+  [16] short  совпало   42 из  281  расхождение: разрыв вероятностей у развилки 0.641 нат
+  [17] short  совпало    9 из  382  расхождение: разрыв вероятностей у развилки 0.207 нат
+  [18] ctx8K  совпало   50 из  384  расхождение: разрыв вероятностей у развилки 0.019 нат
+  [19] ctx16K совпало   53 из  363  расхождение: разрыв вероятностей у развилки 0.051 нат
+  [20] ctx32K совпало   12 из  384  расхождение: разрыв вероятностей у развилки 0.157 нат
+  [21] ctx8K  совпало    9 из  384  расхождение: разрыв вероятностей у развилки 0.304 нат
+  [22] ctx16K совпало   18 из  384  расхождение: разрыв вероятностей у развилки 0.348 нат
+  [23] ctx32K совпало  131 из  384  расхождение: разрыв вероятностей у развилки 0.130 нат
+  итог: полностью одинаковых ответов 0/24, совпавший префикс 1121/8558 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.2550, макс 0.4568
+  прибл. KL по top-5: среднее 0.00416, p99 0.08587, макс 0.15307
+  развилки: 24, разрыв у развилки (нат): 0.019 0.031 0.051 0.130 0.140 0.155 0.157 0.207 0.232 0.304 0.315 0.332 0.348 0.351 0.423 0.445 0.463 0.465 0.468 0.518 0.641 0.891; вне top-5: 2
+##### DONE 2026-12-10T14:09:59+02:00

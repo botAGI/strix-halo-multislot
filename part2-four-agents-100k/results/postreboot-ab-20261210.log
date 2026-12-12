@@ -1,0 +1,82 @@
+##### postreboot-ab старт 2026-12-10T19:26:56+02:00
+##### R: конфиг эталона (4 слота, кэш RAM по умолчанию, MTP 2 / 1207), свежий старт 19:26:56
+  [19:27:11] рука R: pid 2137
+  идентичность R: OK (4 слота, без --cache-ram, MTP 2 / 1207)
+===== accbench lp-postreboot-ref4 2026-12-10T19:27:11 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 382 tg=66.3 draft=244/277
+  lp[ 1] short  tokens= 384 tg=63.4 draft=238/290
+  lp[ 2] short  tokens= 381 tg=59.8 draft=227/310
+  lp[ 3] short  tokens= 380 tg=57.0 draft=221/322
+  lp[ 4] short  tokens= 383 tg=63.0 draft=236/291
+  lp[ 5] short  tokens= 382 tg=57.2 draft=220/324
+  lp[ 6] short  tokens=  88 tg=56.2 draft=50/74
+  lp[ 7] short  tokens= 184 tg=66.6 draft=117/134
+  lp[ 8] short  tokens= 359 tg=44.3 draft=157/402
+  lp[ 9] short  tokens= 384 tg=45.2 draft=168/428
+  lp[10] short  tokens= 384 tg=66.8 draft=248/270
+  lp[11] short  tokens= 379 tg=56.7 draft=218/328
+  lp[12] short  tokens= 384 tg=64.2 draft=241/282
+  lp[13] short  tokens= 349 tg=57.1 draft=219/326
+  lp[14] short  tokens= 384 tg=61.6 draft=232/302
+  lp[15] short  tokens= 380 tg=65.3 draft=242/280
+  lp[16] short  tokens= 334 tg=51.9 draft=174/318
+  lp[17] short  tokens= 384 tg=59.1 draft=227/310
+  lp[18] ctx8K  tokens= 384 tg=57.4 draft=225/316
+  lp[19] ctx16K tokens= 379 tg=61.6 draft=236/284
+  lp[20] ctx32K tokens= 384 tg=54.3 draft=221/322
+  lp[21] ctx8K  tokens= 384 tg=55.7 draft=220/324
+  lp[22] ctx16K tokens= 384 tg=57.7 draft=230/304
+  lp[23] ctx32K tokens= 384 tg=60.5 draft=243/280
+===== сохранено: /home/user/flashnext-qsa/acc-lp-postreboot-ref4.json
+== R против эталона 08:01 (acc-lp-m2)
+  итог: полностью одинаковых ответов 24/24, совпавший префикс 8584/8584 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0000, макс 0.0000
+  прибл. KL по top-5: среднее 0.00000, p99 0.00000, макс 0.00000
+  развилки: 0, разрыв у развилки (нат): -
+##### возврат в итоговую конфигурацию 19:31:24
+  [19:31:37] pid 2361, DropInPaths=[], VK /opt: 1
+  итоговая идентичность: OK
+##### F: итоговая конфигурация, свежий старт, lp сразу 19:31:37
+===== accbench lp-final6-fresh 2026-12-10T19:31:37 | build b13134-a32279c8b | slots 6
+  lp[ 0] short  tokens= 382 tg=65.9 draft=244/277
+  lp[ 1] short  tokens= 384 tg=63.2 draft=238/290
+  lp[ 2] short  tokens= 381 tg=59.8 draft=227/310
+  lp[ 3] short  tokens= 380 tg=56.8 draft=221/322
+  lp[ 4] short  tokens= 383 tg=62.8 draft=236/291
+  lp[ 5] short  tokens= 382 tg=57.2 draft=220/324
+  lp[ 6] short  tokens=  88 tg=56.1 draft=50/74
+  lp[ 7] short  tokens= 184 tg=66.7 draft=117/134
+  lp[ 8] short  tokens= 359 tg=44.2 draft=157/402
+  lp[ 9] short  tokens= 384 tg=45.2 draft=168/428
+  lp[10] short  tokens= 384 tg=66.7 draft=248/270
+  lp[11] short  tokens= 379 tg=56.7 draft=218/328
+  lp[12] short  tokens= 384 tg=63.9 draft=241/282
+  lp[13] short  tokens= 349 tg=57.1 draft=219/326
+  lp[14] short  tokens= 384 tg=61.5 draft=232/302
+  lp[15] short  tokens= 380 tg=65.2 draft=242/280
+  lp[16] short  tokens= 334 tg=52.1 draft=174/318
+  lp[17] short  tokens= 384 tg=59.6 draft=227/310
+  lp[18] ctx8K  tokens= 384 tg=57.4 draft=225/316
+  lp[19] ctx16K tokens= 379 tg=61.5 draft=236/284
+  lp[20] ctx32K tokens= 384 tg=54.1 draft=221/322
+  lp[21] ctx8K  tokens= 384 tg=55.8 draft=220/324
+  lp[22] ctx16K tokens= 384 tg=57.8 draft=230/304
+  lp[23] ctx32K tokens= 384 tg=60.9 draft=243/280
+===== сохранено: /home/user/flashnext-qsa/acc-lp-final6-fresh.json
+== F против R (те же условия старта, другой конфиг)
+  итог: полностью одинаковых ответов 24/24, совпавший префикс 8584/8584 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0000, макс 0.0000
+  прибл. KL по top-5: среднее 0.00000, p99 0.00000, макс 0.00000
+  развилки: 0, разрыв у развилки (нат): -
+== F против прогона после перезагрузки (тот же конфиг, перед ним был смоук)
+  итог: полностью одинаковых ответов 4/24, совпавший префикс 3010/8644 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.2005, макс 0.3978
+  прибл. KL по top-5: среднее 0.00191, p99 0.04309, макс 0.20679
+  развилки: 20, разрыв у развилки (нат): 0.001 0.019 0.021 0.046 0.071 0.144 0.151 0.161 0.207 0.222 0.272 0.304 0.351 0.392 0.404 0.487 0.696 0.861 1.318 1.556
+== F против эталона 08:01
+  итог: полностью одинаковых ответов 24/24, совпавший префикс 8584/8584 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0000, макс 0.0000
+  прибл. KL по top-5: среднее 0.00000, p99 0.00000, макс 0.00000
+  развилки: 0, разрыв у развилки (нат): -
+  [19:35:49] qwen4 active, pid 2361, DropInPaths=[], сбросов GPU: 0, GTT 94 GiB, RAM avail 26 GiB
+##### DONE 2026-12-10T19:35:49+02:00

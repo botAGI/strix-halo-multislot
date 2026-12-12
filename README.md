@@ -2,6 +2,9 @@
 
 **English** · [Русский](README.ru.md)
 
+> **Part 2, December 2026: [four agents, 100K tokens each, on the same mini-PC](part2-four-agents-100k/).**
+> Uncensored Qwen4-35B-A3B at Q8: 90 minutes, 736 tool calls, 0 errors, accuracy intact.
+
 Multi-slot LLM inference recipes and benchmarks for AMD Strix Halo
 (Ryzen AI Max+ 395, Radeon 8060S, 128 GB unified memory). One mini-PC reaches
 **236 tok/s aggregate over 32 concurrent requests** in 75-second screening runs
@@ -42,6 +45,7 @@ some early runs used the b9049 pin, tables mark which).
 - `bench/` — harnesses (Python + requests, no host dependencies).
 - `results/RESULTS.md` — full tables, including failures and refuted hypotheses.
 - `results/raw/` — per-run values, per-minute sustained series, GPU telemetry.
+- `part2-four-agents-100k/` — Part 2 (December 2026): four long-context agents on Qwen4, with its own README, journal, harnesses and raw results.
 
 ## Methodology
 
@@ -80,6 +84,24 @@ some early runs used the b9049 pin, tables mark which).
    hardcoded to 4 slots** (verified on both our images; may change in any build). A server started without the flag is
    already multi-slot. Compare configs by `/props → total_slots`, not by flag lists —
    this mistake almost led us to publish a false 2.6× "finding".
+
+## Part 2: four long-context agents (December 2026)
+
+Part 1 above answers "how many short requests at once". Part 2 asks what an agent builder
+asks: can one box serve four autonomous agents, each with 100K+ tokens of history, without
+losing accuracy? Measured on 2026-12-10 on the same machine with Qwen4-35B-A3B (uncensored
+build, Q8_0), llama.cpp Vulkan, 6 slots × 262,144.
+
+- 90-minute run: 619 agent turns, 736 tool calls, 0 request errors, 0 GPU resets.
+- Four agents at 100–120K tokens each: later turns start in 3.7–4.7 s, 12–14 tok/s per agent.
+- Accuracy: needles 24/24 up to 174K tokens; GSM8K 148 vs 147 of 150 and MMLU-Pro 115 vs 114
+  of 140 with MTP off and on.
+- Two traps for agent clients: changing the reasoning level or the tool list mid-conversation
+  makes the server read the whole history again, and a truncated tool call makes every later
+  request of that conversation fail.
+
+Everything is in [`part2-four-agents-100k/`](part2-four-agents-100k/): README, the full journal (in Russian), harnesses and raw
+results. Same scope note as above: one testbed, and one run per point unless stated.
 
 ## License
 

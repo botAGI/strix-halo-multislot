@@ -1,0 +1,14 @@
+===== soak final2 2026-12-10T14:36:44 | 90.0 мин, 4 агентов, история 40→180K, размышления=mix, побочные запросы раз в 20 с
+  [мон      0s] {"t": 0.3, "gtt_mib": 96259, "avail_mib": 29739, "rss_mib": 570, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон     61s] {"t": 60.6, "gtt_mib": 96852, "avail_mib": 27683, "rss_mib": 2581, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    121s] {"t": 121.0, "gtt_mib": 96885, "avail_mib": 27074, "rss_mib": 4833, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    181s] {"t": 181.3, "gtt_mib": 96959, "avail_mib": 25556, "rss_mib": 6953, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    242s] {"t": 241.6, "gtt_mib": 96999, "avail_mib": 24731, "rss_mib": 7908, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [итог 5 мин @300s] ходов 14 (всего 14), ошибок всего 0, TTFT хода медиана 5.216283083951566 p95 145.45007592701586; маркеров 0, чужих 0, не своих 0
+  [мон    302s] {"t": 302.0, "gtt_mib": 96999, "avail_mib": 25117, "rss_mib": 7522, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    362s] {"t": 362.3, "gtt_mib": 97003, "avail_mib": 25045, "rss_mib": 7647, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    423s] {"t": 422.7, "gtt_mib": 97003, "avail_mib": 25309, "rss_mib": 7424, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    483s] {"t": 483.0, "gtt_mib": 97017, "avail_mib": 24923, "rss_mib": 7843, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [мон    543s] {"t": 543.4, "gtt_mib": 97021, "avail_mib": 24139, "rss_mib": 8666, "gpu_resets": 0, "restarts": 0, "pid": 1398183}
+  [итог 5 мин @600s] ходов 15 (всего 29), ошибок всего 0, TTFT хода медиана 7.013841537002008 p95 107.51922590500908; маркеров 4, чужих 0, не своих 0
+  [мон    604s] {"t": 603.8, "gtt_mib": 97025, "avail_mib": 24264, "rss_mib": 8582, "gpu_resets": 0, "restarts": 0, "pid": 1398183}

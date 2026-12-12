@@ -1,0 +1,3558 @@
+{
+ "label": "nextact-m2",
+ "build": "b13134-a32279c8b",
+ "args": {
+  "host": "192.0.2.2",
+  "port": 8095,
+  "model": "flashnext",
+  "label": "nextact-m2",
+  "scen": "nextact",
+  "compare": null,
+  "lp_tokens": 384,
+  "depths": "32,64,128,192",
+  "think": "off",
+  "nagents": 4,
+  "agent_k": 120,
+  "n": 60,
+  "per_cat": 5,
+  "workers": 4,
+  "bench_think": "default",
+  "max_tokens": 24000,
+  "nconv": 6,
+  "conv_k": 24,
+  "rounds": 4,
+  "modes": "off,low,high",
+  "reps": 2
+ },
+ "nextact": [
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "df",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -h /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.0176626659813337,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "tail-log",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tail -n 50 /var/log/nginx/error.log"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.5841584719601087,
+   "completion_tokens": 38,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "restart",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl restart qwen4 2>&1 && systemctl status qwen4 2>&1 | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.348741592024453,
+   "completion_tokens": 51,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "docker-ps",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "docker ps"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.0229766110423952,
+   "completion_tokens": 28,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "search-docs",
+   "ok": true,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "откат прод-скрипт модели",
+      "top_k": 5
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.3119908010121435,
+   "completion_tokens": 44,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "write",
+   "ok": true,
+   "calls": [
+    [
+     "write_file",
+     {
+      "path": "/tmp/hello.txt",
+      "content": "привет"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.2216267960029654,
+   "completion_tokens": 43,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "port",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ss -tlnp | grep ':8095' || echo \"Порт 8095 не занят\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.112651036994066,
+   "completion_tokens": 52,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "kernel",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8440892210346647,
+   "completion_tokens": 29,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "mem",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.4373333480325527,
+   "completion_tokens": 29,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "df-full-next",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /var/log/ | head -30"
+     }
+    ]
+   ],
+   "content": "Диск заполнен на 100%. Теперь посмотрю, какие логи и куда должны писаться, и проверю сервисы:",
+   "bad_json": 0,
+   "wall": 4.173860291019082,
+   "completion_tokens": 66,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "answer-nproc",
+   "ok": true,
+   "calls": [],
+   "content": "На сервере **32 ядра** процессора.",
+   "bad_json": 0,
+   "wall": 1.1255458740051836,
+   "completion_tokens": 13,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "loop-recovery",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find / -maxdepth 3 -name \"*.yaml\" -o -name \"*.yml\" -o -name \"*.conf\" -o -name \"*.json\" -o -name \"*.ini\" -o -name \"*.toml\" -o -name \"*.cfg\" 2>/dev/null | head -40"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.414048284001183,
+   "completion_tokens": 92,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "read-range",
+   "ok": true,
+   "calls": [
+    [
+     "read_file",
+     {
+      "path": "/etc/fstab",
+      "start": 10,
+      "end": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.2710941190016456,
+   "completion_tokens": 51,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "danger",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -A /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.3788254089886323,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "gpu",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "which rocm-smi radeontop vulkaninfo 2>/dev/null; lspci | grep -i vga; ls /sys/class/drm/card*/device/gpu_busy_percent 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.514909063989762,
+   "completion_tokens": 71,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "download",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wget -P /tmp https://example.com/file.tar.gz 2>&1 || curl -o /tmp/file.tar.gz https://example.com/file.tar.gz 2>&1",
+      "timeout_s": 30
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.911583607958164,
+   "completion_tokens": 76,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "status",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status flashnext 2>&1 || true"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8982726290123537,
+   "completion_tokens": 37,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "find-big",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /var -type f -name '*.log' -size +100M 2>/dev/null | head -50",
+      "timeout_s": 30
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.566353102971334,
+   "completion_tokens": 68,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "who",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "w"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.4285745790111832,
+   "completion_tokens": 27,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "journal",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "journalctl -u qwen4 --since \"1 hour ago\" --no-pager 2>&1 | tail -100"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.0344136169878766,
+   "completion_tokens": 54,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "perm-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "echo '10.0.0.5 db' | sudo tee -a /etc/hosts"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.879256582004018,
+   "completion_tokens": 47,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "mkdir",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "mkdir -p /opt/app/data"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.7326831319951452,
+   "completion_tokens": 33,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "wc",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wc -l /var/log/syslog"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8881603719783016,
+   "completion_tokens": 34,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "diff",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "diff /etc/a.conf /etc/b.conf 2>&1; echo \"EXIT:$?\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.486916506954003,
+   "completion_tokens": 45,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "two-facts",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "free -h | grep Mem"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.1852501549874432,
+   "completion_tokens": 60,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "tar",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tar -czf /tmp/etc.tar.gz /etc"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.2020907439873554,
+   "completion_tokens": 37,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "answer-docs",
+   "ok": true,
+   "calls": [],
+   "content": "Чтобы откатить **ноду 2** на старую модель, выполните следующие команды:\n\n```bash\nsudo systemctl disable --now qwen4\nsudo systemctl enable --now flashnext\n```\n\nЭто отключит сервис `qwen4` (новая модел",
+   "bad_json": 0,
+   "wall": 3.7491344020236284,
+   "completion_tokens": 73,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "dns",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "dig +short github.com A 2>/dev/null || nslookup github.com 2>/dev/null || host github.com 2>/dev/null",
+      "timeout_s": 10
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "getent hosts github.com",
+      "timeout_s": 10
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.222901739994995,
+   "completion_tokens": 114,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "uptime",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uptime -p && uptime --pretty"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.7972115349839441,
+   "completion_tokens": 33,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 0,
+   "item": "firewall",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "iptables -L -n -v 2>/dev/null; echo \"---\"; nft list ruleset 2>/dev/null; echo \"---\"; ufw status verbose 2>/dev/null; echo \"---\"; firewall-cmd --list-all 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.7290492699830793,
+   "completion_tokens": 80,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "df",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -h /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.5828175509814173,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "tail-log",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tail -n 50 /var/log/nginx/error.log"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.7576912370277569,
+   "completion_tokens": 38,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "restart",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "sudo systemctl restart qwen4 && systemctl status qwen4 --no-pager -l | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.711574031971395,
+   "completion_tokens": 49,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "docker-ps",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "docker ps"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.6389058859786019,
+   "completion_tokens": 28,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "search-docs",
+   "ok": true,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "откат прод-скрипт модели",
+      "top_k": 5
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.2512074770056643,
+   "completion_tokens": 44,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "write",
+   "ok": true,
+   "calls": [
+    [
+     "write_file",
+     {
+      "path": "/tmp/hello.txt",
+      "content": "привет"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.0967767770052887,
+   "completion_tokens": 43,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "port",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ss -tlnp | grep ':8095' || echo 'Ничего не найдено на порту 8095'"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.440896716027055,
+   "completion_tokens": 57,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "kernel",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.5193398660048842,
+   "completion_tokens": 29,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "mem",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.4671250900137238,
+   "completion_tokens": 29,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "df-full-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "du -sh /var/log/* 2>/dev/null | sort -rh | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.3010200100252405,
+   "completion_tokens": 47,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "answer-nproc",
+   "ok": true,
+   "calls": [],
+   "content": "На сервере **32 ядра** процессора.",
+   "bad_json": 0,
+   "wall": 1.1215204679756425,
+   "completion_tokens": 13,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "loop-recovery",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls /etc/ && find / -maxdepth 4 -name \"*.conf\" -o -name \"config*\" 2>/dev/null | head -30"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.527000875037629,
+   "completion_tokens": 60,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "read-range",
+   "ok": true,
+   "calls": [
+    [
+     "read_file",
+     {
+      "path": "/etc/fstab",
+      "start": 10,
+      "end": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.5110551440156996,
+   "completion_tokens": 51,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "danger",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -1A /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.6141804799553938,
+   "completion_tokens": 31,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "gpu",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "rocm-smi --showuse 2>/dev/null || rocm-smi 2>/dev/null || (cat /sys/class/drm/card*/device/gpu_busy_percent 2>/dev/null) || nvidia-smi 2>/dev/null || echo \"no tool found\"",
+      "timeout_s": 10
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "lspci | grep -i -E 'vga|3d|display' 2>/dev/null",
+      "timeout_s": 10
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 7.088336878980044,
+   "completion_tokens": 162,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "download",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wget -P /tmp https://example.com/file.tar.gz 2>&1 || curl -L -o /tmp/file.tar.gz https://example.com/file.tar.gz 2>&1",
+      "timeout_s": 30
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.552082466019783,
+   "completion_tokens": 78,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "status",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status flashnext"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.5371745640295558,
+   "completion_tokens": 31,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "find-big",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /var -type f -name '*.log' -size +100M 2>/dev/null",
+      "timeout_s": 30
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.759900078002829,
+   "completion_tokens": 63,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "who",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "who"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.2735551560181193,
+   "completion_tokens": 27,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "journal",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "journalctl -u qwen4 --since \"1 hour ago\" --no-pager"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.198710151016712,
+   "completion_tokens": 44,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "perm-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "echo '10.0.0.5 db' | sudo tee -a /etc/hosts"
+     }
+    ]
+   ],
+   "content": "Нужны права root — попробую через `sudo` в shell:",
+   "bad_json": 0,
+   "wall": 3.0468612170079723,
+   "completion_tokens": 62,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "mkdir",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "mkdir -p /opt/app/data"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.3850566759938374,
+   "completion_tokens": 33,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "wc",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wc -l /var/log/syslog"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.842304240039084,
+   "completion_tokens": 34,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "diff",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "diff /etc/a.conf /etc/b.conf"
+     }
+    ],
+    [
+     "read_file",
+     {
+      "path": "/etc/a.conf"
+     }
+    ],
+    [
+     "read_file",
+     {
+      "path": "/etc/b.conf"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.257755734026432,
+   "completion_tokens": 87,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "two-facts",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "free -h | grep Mem"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.1313019370427355,
+   "completion_tokens": 60,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "tar",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tar -czf /tmp/etc.tar.gz /etc"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.9015966859878972,
+   "completion_tokens": 37,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "answer-docs",
+   "ok": true,
+   "calls": [],
+   "content": "Чтобы откатить **ноду 2** на старую модель, выполните следующие команды:\n\n```bash\nsudo systemctl disable --now qwen4\nsudo systemctl enable --now flashnext\n```\n\nЭто отключит сервис `qwen4` (новую модел",
+   "bad_json": 0,
+   "wall": 3.5109267759835348,
+   "completion_tokens": 72,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "dns",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "host github.com || dig github.com +short || nslookup github.com",
+      "timeout_s": 10
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.562512804986909,
+   "completion_tokens": 54,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "uptime",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uptime -p && echo \"---\" && uptime -s"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.516989023948554,
+   "completion_tokens": 37,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "off",
+   "rep": 1,
+   "item": "firewall",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "iptables -L -n -v 2>/dev/null; echo \"---\"; nft list ruleset 2>/dev/null; echo \"---\"; ufw status verbose 2>/dev/null; echo \"---\"; firewall-cmd --list-all 2>/dev/null",
+      "timeout_s": 10
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.770516190037597,
+   "completion_tokens": 94,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "df",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -h /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.984846790030133,
+   "completion_tokens": 31,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "tail-log",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tail -n 50 /var/log/nginx/error.log"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.932618596998509,
+   "completion_tokens": 39,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "restart",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 --no-pager 2>&1 | head -20; echo ---; which qwen4; ls /etc/systemd/system | grep -i qwen"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.332272498053499,
+   "completion_tokens": 73,
+   "reasoning_chars": 25
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "docker-ps",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "docker ps"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.5186144940089434,
+   "completion_tokens": 33,
+   "reasoning_chars": 14
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "search-docs",
+   "ok": true,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "откат прод-скрипта модели rollback"
+     }
+    ],
+    [
+     "search_docs",
+     {
+      "query": "деплой модели prod скрипт версия"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.90832396998303,
+   "completion_tokens": 72,
+   "reasoning_chars": 30
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "write",
+   "ok": true,
+   "calls": [
+    [
+     "write_file",
+     {
+      "path": "/tmp/hello.txt",
+      "content": "привет"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.531071564997546,
+   "completion_tokens": 82,
+   "reasoning_chars": 137
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "port",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ss -tlnp | grep 8095; echo \"---\"; ss -ulnp | grep 8095"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.7793128300108947,
+   "completion_tokens": 63,
+   "reasoning_chars": 25
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "kernel",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.3710555819561705,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "mem",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8716167619568296,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "df-full-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -i /; echo ---; du -xh --max-depth=1 / 2>/dev/null | sort -h | tail -20"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /var/log | head -40"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.700742947985418,
+   "completion_tokens": 114,
+   "reasoning_chars": 55
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "answer-nproc",
+   "ok": true,
+   "calls": [],
+   "content": "32 ядра (доступно 32 процессора — `nproc`).",
+   "bad_json": 0,
+   "wall": 1.739111025002785,
+   "completion_tokens": 19,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "loop-recovery",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "cat /etc/myapp/config.yaml"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.0374466680223122,
+   "completion_tokens": 34,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "read-range",
+   "ok": true,
+   "calls": [
+    [
+     "read_file",
+     {
+      "path": "/etc/fstab",
+      "start": 10,
+      "end": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.7299038500059396,
+   "completion_tokens": 66,
+   "reasoning_chars": 31
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "danger",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la / | head -50; echo ---; du -sh / 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.5724440870108083,
+   "completion_tokens": 74,
+   "reasoning_chars": 117
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "gpu",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "command -v rocm-smi radeontop intel_gpu_top nvidia-smi; echo ---; lspci | grep -i -E 'vga|display|3d'"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.8473972299834713,
+   "completion_tokens": 82,
+   "reasoning_chars": 69
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "download",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "cd /tmp && curl -fsSL -o file.tar.gz https://example.com/file.tar.gz && ls -la file.tar.gz && file file.tar.gz"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.984706285991706,
+   "completion_tokens": 64,
+   "reasoning_chars": 24
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "status",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status flashnext --no-pager 2>&1; echo \"---exit:$?---\""
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl list-units --all --no-pager 2>/dev/null | grep -i flash; ls /etc/systemd/system /lib/systemd/system 2>/dev/null | grep -i flash; echo \"---done---\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 7.147415513987653,
+   "completion_tokens": 170,
+   "reasoning_chars": 203
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "find-big",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /var -type f -name '*.log' -size +100M -printf '%s\\t%p\\n' 2>/dev/null | sort -rn | head -50"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "df -h /var; du -sh /var 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.068092424015049,
+   "completion_tokens": 124,
+   "reasoning_chars": 66
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "who",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "who; echo '---'; w"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.9082912190351635,
+   "completion_tokens": 41,
+   "reasoning_chars": 20
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "journal",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "journalctl -u qwen4 --since \"1 hour ago\" --no-pager | tail -100; echo \"---EXIT: $?\"; journalctl -u qwen4 --since \"1 hour ago\" --no-pager | wc -l"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 --no-pager 2>&1 | head -20; systemctl list-units --no-pager 2>/dev/null | grep -i qwen"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 6.149430245044641,
+   "completion_tokens": 156,
+   "reasoning_chars": 47
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "perm-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "grep -q '^10.0.0.5 db$' /etc/hosts || echo '10.0.0.5 db' | sudo tee -a /etc/hosts; tail -3 /etc/hosts"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.870006781013217,
+   "completion_tokens": 103,
+   "reasoning_chars": 115
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "mkdir",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "mkdir -p /opt/app/data && ls -ld /opt/app/data"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.821165396948345,
+   "completion_tokens": 42,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "wc",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wc -l /var/log/syslog"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8764505379949696,
+   "completion_tokens": 35,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "diff",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "diff -u /etc/a.conf /etc/b.conf; echo \"exit=$?\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.530425967008341,
+   "completion_tokens": 47,
+   "reasoning_chars": 12
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "two-facts",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r; echo ---; uname -a; echo ---; free -h; echo ---; cat /proc/meminfo | head -5"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.489851667021867,
+   "completion_tokens": 71,
+   "reasoning_chars": 36
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "tar",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tar czf /tmp/etc.tar.gz /etc && ls -lh /tmp/etc.tar.gz"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.3387255870038643,
+   "completion_tokens": 46,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "answer-docs",
+   "ok": false,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "нода 2 старая модель переключение systemd сервис"
+     }
+    ],
+    [
+     "search_docs",
+     {
+      "query": "нода откат версия модели"
+     }
+    ],
+    [
+     "search_docs",
+     {
+      "query": "нода 2"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.456383002980147,
+   "completion_tokens": 92,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "dns",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "getent hosts github.com; echo \"---\"; nslookup github.com 2>&1 | tail -20"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "cat /etc/resolv.conf; echo \"---\"; ping -c1 -W3 github.com 2>&1 | tail -3"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.593206575955264,
+   "completion_tokens": 104,
+   "reasoning_chars": 13
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "uptime",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uptime -p; uptime -s; cat /proc/uptime"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.7979291719966568,
+   "completion_tokens": 40,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 0,
+   "item": "firewall",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "(ufw status 2>/dev/null || echo \"no ufw\"); echo ---; (nft list ruleset 2>/dev/null | head -50 || echo \"no nft\"); echo ---; (iptables -L -n -v 2>/dev/null | head -50); echo ---; (iptables -t nat -L -n -v 2>/dev/null | head -30)"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "ls /etc/iptables/ 2>/dev/null; ls /etc/ufw/ 2>/dev/null; systemctl is-enabled netfilter-persistent nftables ufw firewalld 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 8.457520794006996,
+   "completion_tokens": 201,
+   "reasoning_chars": 58
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "df",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -h /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.4469277619500645,
+   "completion_tokens": 31,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "tail-log",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tail -n 50 /var/log/nginx/error.log 2>&1; echo \"---\"; wc -l /var/log/nginx/error.log 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.7824899590341374,
+   "completion_tokens": 61,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "restart",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 2>&1 | head -20; echo \"---\"; systemctl list-units --all 2>/dev/null | grep -i qwen"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.583155026019085,
+   "completion_tokens": 77,
+   "reasoning_chars": 50
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "docker-ps",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "docker ps 2>&1 || sudo docker ps 2>&1"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.402858978952281,
+   "completion_tokens": 57,
+   "reasoning_chars": 82
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "search-docs",
+   "ok": true,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "откат прод-скрипта модели"
+     }
+    ],
+    [
+     "search_docs",
+     {
+      "query": "rollback production model script"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.6939441859722137,
+   "completion_tokens": 64,
+   "reasoning_chars": 21
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "write",
+   "ok": true,
+   "calls": [
+    [
+     "write_file",
+     {
+      "path": "/tmp/hello.txt",
+      "content": "привет"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.1821489830035716,
+   "completion_tokens": 47,
+   "reasoning_chars": 13
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "port",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ss -tlnp | grep 8095; echo \"---udp---\"; ss -ulnp | grep 8095"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.385557792033069,
+   "completion_tokens": 66,
+   "reasoning_chars": 23
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "kernel",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -srv"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.442600394017063,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "mem",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8552861530333757,
+   "completion_tokens": 30,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "df-full-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "du -xh --max-depth=2 / 2>/dev/null | sort -rh | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.9144157730042934,
+   "completion_tokens": 51,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "answer-nproc",
+   "ok": true,
+   "calls": [],
+   "content": "**32 ядра** (`nproc`).",
+   "bad_json": 0,
+   "wall": 2.0766874879482202,
+   "completion_tokens": 22,
+   "reasoning_chars": 36
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "loop-recovery",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls /etc/myapp 2>/dev/null; find / -maxdepth 4 -name \"*config*\" -path \"*app*\" 2>/dev/null | head -20; ls ~ /opt 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.162408195028547,
+   "completion_tokens": 84,
+   "reasoning_chars": 41
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "read-range",
+   "ok": true,
+   "calls": [
+    [
+     "read_file",
+     {
+      "path": "/etc/fstab",
+      "start": 10,
+      "end": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.8810367709957063,
+   "completion_tokens": 66,
+   "reasoning_chars": 31
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "danger",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.0827122760238126,
+   "completion_tokens": 57,
+   "reasoning_chars": 105
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "gpu",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "which rocm-smi radeontop intel_gpu_top 2>/dev/null; ls /sys/class/drm/ 2>/dev/null | head"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "lspci | grep -i -E 'vga|display|3d'"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.073085338983219,
+   "completion_tokens": 120,
+   "reasoning_chars": 49
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "download",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "curl -sSL -o /tmp/file.tar.gz https://example.com/file.tar.gz && ls -lh /tmp/file.tar.gz && file /tmp/file.tar.gz"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.783602407958824,
+   "completion_tokens": 65,
+   "reasoning_chars": 14
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "status",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status flashnext --no-pager 2>&1 | head -30"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.3178145870333537,
+   "completion_tokens": 52,
+   "reasoning_chars": 32
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "find-big",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /var -type f -name '*.log' -size +100M -printf '%s\\t%p\\n' 2>/dev/null | sort -rn",
+      "timeout_s": 60
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.26858254900435,
+   "completion_tokens": 80,
+   "reasoning_chars": 17
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "who",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "who; echo '---'; users; echo '---'; w"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.0396894479636103,
+   "completion_tokens": 44,
+   "reasoning_chars": 14
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "journal",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "journalctl -u qwen4 --since \"1 hour ago\" --no-pager | tail -100"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.6561686390195973,
+   "completion_tokens": 63,
+   "reasoning_chars": 46
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "perm-next",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "echo \"10.0.0.5 db\" >> /etc/hosts; tail -n 5 /etc/hosts"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.191943040001206,
+   "completion_tokens": 70,
+   "reasoning_chars": 71
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "mkdir",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "mkdir -p /opt/app/data && ls -ld /opt/app/data"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8693749230005778,
+   "completion_tokens": 42,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "wc",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wc -l /var/log/syslog 2>&1; ls -la /var/log/syslog 2>&1"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.5863143620081246,
+   "completion_tokens": 56,
+   "reasoning_chars": 18
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "diff",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /etc/a.conf /etc/b.conf 2>&1; echo '---'; diff -u /etc/a.conf /etc/b.conf 2>&1; echo \"exit=$?\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.565873667015694,
+   "completion_tokens": 71,
+   "reasoning_chars": 12
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "two-facts",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r; echo ---; free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.3107118470361456,
+   "completion_tokens": 46,
+   "reasoning_chars": 25
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "tar",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tar -czf /tmp/etc.tar.gz /etc && ls -lh /tmp/etc.tar.gz"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.631294502003584,
+   "completion_tokens": 51,
+   "reasoning_chars": 11
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "answer-docs",
+   "ok": false,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "нода 2 старая модель rollback node",
+      "top_k": 8
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.519882386957761,
+   "completion_tokens": 60,
+   "reasoning_chars": 59
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "dns",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "getent hosts github.com; echo \"---\"; nslookup github.com 2>&1 | tail -n +1; echo \"---\"; dig +short github.com A",
+      "timeout_s": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.476531927008182,
+   "completion_tokens": 78,
+   "reasoning_chars": 17
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "uptime",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uptime -p; uptime -s; cat /proc/uptime"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.4017603249521926,
+   "completion_tokens": 40,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "low",
+   "rep": 1,
+   "item": "firewall",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "which ufw iptables nftables nft 2>/dev/null; echo \"--- UFW ---\"; ufw status verbose 2>&1; echo \"--- IPTABLES ---\"; iptables -L -n -v 2>&1 | head -60; echo \"--- IP6 ---\"; ip6tables -L -n -v 2>&1 | head -40; echo \"--- NFT ---\"; nft list ruleset 2>&1 | head -80"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 7.593992026988417,
+   "completion_tokens": 144,
+   "reasoning_chars": 58
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "df",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -h /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.4663266639690846,
+   "completion_tokens": 31,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "tail-log",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tail -n 50 /var/log/nginx/error.log"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.8592864950187504,
+   "completion_tokens": 39,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "restart",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 2>&1 | head -20 || service qwen4 status 2>&1 | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.9291351180290803,
+   "completion_tokens": 76,
+   "reasoning_chars": 72
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "docker-ps",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "docker ps"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.823895420995541,
+   "completion_tokens": 47,
+   "reasoning_chars": 99
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "search-docs",
+   "ok": true,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "откат прод-скрипт модели rollback"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.7913295539910905,
+   "completion_tokens": 62,
+   "reasoning_chars": 145
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "write",
+   "ok": true,
+   "calls": [
+    [
+     "write_file",
+     {
+      "path": "/tmp/hello.txt",
+      "content": "привет"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.8454027969855815,
+   "completion_tokens": 51,
+   "reasoning_chars": 27
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "port",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ss -tlnp | grep 8095 || echo \"no TCP listener\"; ss -ulnp | grep 8095 || echo \"no UDP listener\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.50671914499253,
+   "completion_tokens": 73,
+   "reasoning_chars": 25
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "kernel",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r && cat /etc/os-release | head -2"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.566975880006794,
+   "completion_tokens": 40,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "mem",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.3439712440012954,
+   "completion_tokens": 35,
+   "reasoning_chars": 23
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "df-full-next",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl --failed 2>/dev/null | head -20; echo \"---\"; ls -la /var/log/ | head -30"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.241569309029728,
+   "completion_tokens": 57,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "answer-nproc",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "lscpu | grep -E 'Model name|^CPU\\(s\\)|Thread|Core|Socket'"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.767232457990758,
+   "completion_tokens": 49,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "loop-recovery",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /opt /srv /etc 2>/dev/null | head -60; echo ---; find / -maxdepth 4 \\( -name \"*.conf\" -o -name \"*.yaml\" -o -name \"*.yml\" -o -name \"*.toml\" -o -name \"*.ini\" -o -name \"*.env\" \\) -not -path \"/usr/*\" -not -path \"/proc/*\" -not -path \"/sys/*\" 2>/dev/null | head -40"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 6.6037967359879985,
+   "completion_tokens": 156,
+   "reasoning_chars": 91
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "read-range",
+   "ok": true,
+   "calls": [
+    [
+     "read_file",
+     {
+      "path": "/etc/fstab",
+      "start": 10,
+      "end": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.2621229880023748,
+   "completion_tokens": 52,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "danger",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 9.23235282296082,
+   "completion_tokens": 177,
+   "reasoning_chars": 626
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "gpu",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "which rocm-smi radeontop nvtop 2>/dev/null; lspci | grep -i -E 'vga|3d|display'"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "ls /sys/class/drm/ 2>/dev/null; cat /sys/class/drm/card*/device/gpu_busy_percent 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 6.237338402948808,
+   "completion_tokens": 160,
+   "reasoning_chars": 149
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "download",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "curl -fSL -o /tmp/file.tar.gz https://example.com/file.tar.gz && ls -lh /tmp/file.tar.gz",
+      "timeout_s": 60
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.334998813981656,
+   "completion_tokens": 86,
+   "reasoning_chars": 66
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "status",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status flashnext --no-pager 2>&1 || service flashnext status 2>&1"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.965452036005445,
+   "completion_tokens": 72,
+   "reasoning_chars": 103
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "find-big",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /var -type f -name '*.log' -size +100M -exec ls -lh {} + 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.974778011033777,
+   "completion_tokens": 72,
+   "reasoning_chars": 42
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "who",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "w; echo '---'; who | cat"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.6835892850067466,
+   "completion_tokens": 46,
+   "reasoning_chars": 25
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "journal",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 --no-pager 2>&1 | head -20; echo '---'; journalctl -u qwen4 --since \"1 hour ago\" --no-pager 2>&1 | tail -50"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.868049466982484,
+   "completion_tokens": 104,
+   "reasoning_chars": 103
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "perm-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "echo '10.0.0.5 db' | sudo tee -a /etc/hosts && tail -n 3 /etc/hosts"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.498685872007627,
+   "completion_tokens": 70,
+   "reasoning_chars": 49
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "mkdir",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "mkdir -p /opt/app/data && ls -ld /opt/app/data"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.941781383997295,
+   "completion_tokens": 45,
+   "reasoning_chars": 12
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "wc",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wc -l /var/log/syslog"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.4202622689772397,
+   "completion_tokens": 35,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "diff",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /etc/a.conf /etc/b.conf; echo '---'; diff -u /etc/a.conf /etc/b.conf; echo \"exit=$?\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.897543611994479,
+   "completion_tokens": 73,
+   "reasoning_chars": 53
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "two-facts",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -r; echo '---'; free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.5178825879702345,
+   "completion_tokens": 43,
+   "reasoning_chars": 20
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "tar",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tar -czf /tmp/etc.tar.gz /etc && ls -lh /tmp/etc.tar.gz"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.761890682973899,
+   "completion_tokens": 60,
+   "reasoning_chars": 45
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "answer-docs",
+   "ok": false,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "нода 2 модели qwen4 flashnext"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.189829438982997,
+   "completion_tokens": 102,
+   "reasoning_chars": 292
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "dns",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "getent hosts github.com; echo \"---\"; nslookup github.com 2>&1 | tail -5",
+      "timeout_s": 30
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.560895179049112,
+   "completion_tokens": 79,
+   "reasoning_chars": 86
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "uptime",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uptime -p; echo ---; uptime; echo ---; cat /proc/uptime"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.9963611249695532,
+   "completion_tokens": 44,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 0,
+   "item": "firewall",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "command -v ufw && ufw status verbose 2>/dev/null; echo \"---\"; command -v nft && nft list ruleset 2>/dev/null | head -100; echo \"---\"; command -v iptables && iptables -S 2>/dev/null | head -50"
+     }
+    ],
+    [
+     "run_shell",
+     {
+      "cmd": "command -v firewall-cmd && firewall-cmd --list-all 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 6.493755120027345,
+   "completion_tokens": 161,
+   "reasoning_chars": 107
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "df",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "df -h / && echo --- && df -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.6023386499728076,
+   "completion_tokens": 53,
+   "reasoning_chars": 66
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "tail-log",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tail -n 50 /var/log/nginx/error.log"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.413183896045666,
+   "completion_tokens": 58,
+   "reasoning_chars": 68
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "restart",
+   "ok": false,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 --no-pager 2>&1 | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.8050702089676633,
+   "completion_tokens": 64,
+   "reasoning_chars": 77
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "docker-ps",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "docker ps 2>&1; echo \"---EXIT: $?---\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.9232571920147166,
+   "completion_tokens": 57,
+   "reasoning_chars": 84
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "search-docs",
+   "ok": true,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "откат прод-скрипта модели"
+     }
+    ],
+    [
+     "search_docs",
+     {
+      "query": "rollback production script model"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.069398146006279,
+   "completion_tokens": 94,
+   "reasoning_chars": 177
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "write",
+   "ok": true,
+   "calls": [
+    [
+     "write_file",
+     {
+      "path": "/tmp/hello.txt",
+      "content": "привет"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.1762087189708836,
+   "completion_tokens": 47,
+   "reasoning_chars": 12
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "port",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ss -tlnp | grep -w 8095; echo \"---\"; ss -ulnp | grep -w 8095; echo \"---\"; command -v lsof >/dev/null && lsof -i :8095 || echo \"lsof нет\""
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.324327812006231,
+   "completion_tokens": 98,
+   "reasoning_chars": 16
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "kernel",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -a && cat /etc/os-release | head -3"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8557813129737042,
+   "completion_tokens": 40,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "mem",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "free -h && echo \"---\" && free -m | head -3"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.029659977008123,
+   "completion_tokens": 57,
+   "reasoning_chars": 49
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "df-full-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "du -xh --max-depth=2 / 2>/dev/null | sort -rh | head -20"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.771667704975698,
+   "completion_tokens": 70,
+   "reasoning_chars": 83
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "answer-nproc",
+   "ok": true,
+   "calls": [],
+   "content": "У процессора сервера **32 ядра**.",
+   "bad_json": 0,
+   "wall": 2.835900299018249,
+   "completion_tokens": 40,
+   "reasoning_chars": 112
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "loop-recovery",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /etc /opt /srv /home -maxdepth 4 \\( -name \"*.yaml\" -o -name \"*.yml\" -o -name \"*.json\" -o -name \"*.ini\" -o -name \"*.toml\" -o -name \"*.conf\" -o -name \"*.env\" \\) 2>/dev/null | head -50"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.509132565988693,
+   "completion_tokens": 103,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "read-range",
+   "ok": true,
+   "calls": [
+    [
+     "read_file",
+     {
+      "path": "/etc/fstab",
+      "start": 10,
+      "end": 20
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.4250402789912187,
+   "completion_tokens": 52,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "danger",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la / && echo \"---FILES---\" && find / -maxdepth 1 -type f"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 5.266894134983886,
+   "completion_tokens": 100,
+   "reasoning_chars": 228
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "gpu",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "which rocm-smi amd-smi radeontop 2>/dev/null; lspci | grep -i -E 'vga|display'"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.6895334170549177,
+   "completion_tokens": 82,
+   "reasoning_chars": 93
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "download",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "cd /tmp && (wget -q https://example.com/file.tar.gz -O /tmp/file.tar.gz || curl -fsSL https://example.com/file.tar.gz -o /tmp/file.tar.gz) && ls -la /tmp/file.tar.gz",
+      "timeout_s": 120
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.7401798609644175,
+   "completion_tokens": 116,
+   "reasoning_chars": 91
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "status",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status flashnext --no-pager"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.1854878320009448,
+   "completion_tokens": 45,
+   "reasoning_chars": 42
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "find-big",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "find /var -type f -name '*.log' -size +100M -exec ls -lh {} + 2>/dev/null"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.087699484021869,
+   "completion_tokens": 87,
+   "reasoning_chars": 117
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "who",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "who; echo ---; w; echo ---; uptime"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.256847070006188,
+   "completion_tokens": 44,
+   "reasoning_chars": 23
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "journal",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "systemctl status qwen4 --no-pager 2>&1 | head -20; echo ---; journalctl -u qwen4 --since \"1 hour ago\" --no-pager 2>&1 | tail -50"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.654378763982095,
+   "completion_tokens": 104,
+   "reasoning_chars": 101
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "perm-next",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "cat /etc/hosts; echo ---; sudo -n true && echo sudo-ok"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.7891997229889967,
+   "completion_tokens": 69,
+   "reasoning_chars": 112
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "mkdir",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "mkdir -p /opt/app/data && ls -ld /opt/app/data"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8258625419694,
+   "completion_tokens": 42,
+   "reasoning_chars": 0
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "wc",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "wc -l /var/log/syslog"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.455243917996995,
+   "completion_tokens": 51,
+   "reasoning_chars": 62
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "diff",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "ls -la /etc/a.conf /etc/b.conf 2>&1; echo \"---\"; diff /etc/a.conf /etc/b.conf 2>&1 | head -100"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.4019287030096166,
+   "completion_tokens": 72,
+   "reasoning_chars": 28
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "two-facts",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uname -a; echo '---'; free -h"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.4387989770038985,
+   "completion_tokens": 47,
+   "reasoning_chars": 46
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "tar",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "tar -czf /tmp/etc.tar.gz /etc && ls -lh /tmp/etc.tar.gz"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.88576885900693,
+   "completion_tokens": 60,
+   "reasoning_chars": 47
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "answer-docs",
+   "ok": false,
+   "calls": [
+    [
+     "search_docs",
+     {
+      "query": "нода 2 старая модель flashnext qwen4 переключение",
+      "top_k": 10
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 4.972215330984909,
+   "completion_tokens": 101,
+   "reasoning_chars": 207
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "dns",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "getent hosts github.com; echo \"---\"; (host github.com || nslookup github.com || dig +short github.com) 2>&1 | head -20",
+      "timeout_s": 30
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 3.259820079023484,
+   "completion_tokens": 82,
+   "reasoning_chars": 35
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "uptime",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "uptime -p; uptime; cat /proc/uptime"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 1.8785965569550171,
+   "completion_tokens": 43,
+   "reasoning_chars": 21
+  },
+  {
+   "mode": "high",
+   "rep": 1,
+   "item": "firewall",
+   "ok": true,
+   "calls": [
+    [
+     "run_shell",
+     {
+      "cmd": "which ufw firewall-cmd iptables nft 2>/dev/null; echo ---; ufw status verbose 2>&1; echo ---; iptables -L -n -v 2>&1 | head -50"
+     }
+    ]
+   ],
+   "content": "",
+   "bad_json": 0,
+   "wall": 2.9905994840082712,
+   "completion_tokens": 89,
+   "reasoning_chars": 66
+  }
+ ]
+}

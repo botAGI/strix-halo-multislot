@@ -1,0 +1,70 @@
+{
+ "label": "qwen4-mtp2-ub2048-stall-warm",
+ "props": {
+  "build_info": "b13134-a32279c8b",
+  "total_slots": 4,
+  "model_alias": "flashnext"
+ },
+ "results": [
+  {
+   "tag": "stall-gen0",
+   "ttft_any": 0.7487709349952638,
+   "ttft": 0.7487709349952638,
+   "wall": 89.34392856899649,
+   "prompt_n": 85,
+   "cache_n": 13,
+   "prompt_tps": 120.6896062111131,
+   "pred_n": 800,
+   "pred_tps": 9.018917116569346,
+   "gap_max": 2.774475849000737,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "stall-gen1",
+   "ttft_any": 0.7483067369903438,
+   "ttft": 0.7483067369903438,
+   "wall": 89.21981465996942,
+   "prompt_n": 85,
+   "cache_n": 13,
+   "prompt_tps": 118.21037831493192,
+   "pred_n": 800,
+   "pred_tps": 9.031515036534344,
+   "gap_max": 2.7746645489824004,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "stall-gen2",
+   "ttft_any": 0.7494033820112236,
+   "ttft": 0.7494033820112236,
+   "wall": 89.4602752859937,
+   "prompt_n": 98,
+   "cache_n": 0,
+   "prompt_tps": 142.74935252972244,
+   "pred_n": 800,
+   "pred_tps": 9.007144187198353,
+   "gap_max": 2.774654589011334,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "stall-late64K",
+   "ttft_any": 63.10491255897796,
+   "ttft": 63.10491255897796,
+   "wall": 65.72701824799879,
+   "prompt_n": 55571,
+   "cache_n": 0,
+   "prompt_tps": 881.4771343045279,
+   "pred_n": 64,
+   "pred_tps": 24.044810366595573,
+   "gap_max": 0.1340825610095635,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  }
+ ]
+}

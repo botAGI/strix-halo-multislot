@@ -1,0 +1,100 @@
+{
+ "label": "kv8-m2-depth",
+ "props": {
+  "build_info": "b13134-a32279c8b",
+  "total_slots": 4,
+  "model_alias": "flashnext"
+ },
+ "results": [
+  {
+   "tag": "depth-32K",
+   "ttft_any": 22.430024996050633,
+   "ttft": 22.430024996050633,
+   "wall": 27.21056757000042,
+   "prompt_n": 24475,
+   "cache_n": 64,
+   "prompt_tps": 1093.2498088990399,
+   "pred_n": 256,
+   "pred_tps": 53.349758084998925,
+   "gap_max": 0.04903451103018597,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-32K-next",
+   "ttft_any": 0.2587923950050026,
+   "ttft": 0.2587923950050026,
+   "wall": 2.864785983983893,
+   "prompt_n": 32,
+   "cache_n": 24794,
+   "prompt_tps": 138.13406774612685,
+   "pred_n": 128,
+   "pred_tps": 48.75464512760664,
+   "gap_max": 0.04762303503230214,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-128K",
+   "ttft_any": 123.59739572298713,
+   "ttft": 123.59739572298713,
+   "wall": 128.11094041902106,
+   "prompt_n": 101289,
+   "cache_n": 64,
+   "prompt_tps": 820.831793397491,
+   "pred_n": 256,
+   "pred_tps": 56.53806142294993,
+   "gap_max": 0.06718534301035106,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-128K-next",
+   "ttft_any": 0.3478807780193165,
+   "ttft": 0.3478807780193165,
+   "wall": 3.1392493220046163,
+   "prompt_n": 32,
+   "cache_n": 101608,
+   "prompt_tps": 118.7789523696401,
+   "pred_n": 128,
+   "pred_tps": 45.55398487966395,
+   "gap_max": 0.05235600098967552,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-192K",
+   "ttft_any": 260.7194543440128,
+   "ttft": 260.7194543440128,
+   "wall": 265.74278043204686,
+   "prompt_n": 175893,
+   "cache_n": 64,
+   "prompt_tps": 676.2433403527546,
+   "pred_n": 256,
+   "pred_tps": 50.814597858254366,
+   "gap_max": 0.07009554299293086,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-192K-next",
+   "ttft_any": 0.43154858698835596,
+   "ttft": 0.43154858698835596,
+   "wall": 3.3020880289841443,
+   "prompt_n": 32,
+   "cache_n": 176212,
+   "prompt_tps": 104.0938145503635,
+   "pred_n": 128,
+   "pred_tps": 44.32249747152367,
+   "gap_max": 0.05439068499254063,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  }
+ ]
+}

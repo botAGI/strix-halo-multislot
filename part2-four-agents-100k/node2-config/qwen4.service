@@ -1,0 +1,36 @@
+[Unit]
+Description=Qwen4-35B-A3B Uncensored (Q8_0, 6 slots x 262K, MTP 2) — llama.cpp Vulkan/RADV on gfx1151, port 8095 (replaces flashnext on node 2, 2026-12-10)
+Documentation=https://github.com/ggml-org/llama.cpp
+After=network-online.target agmind-gpu-perf.service
+Wants=network-online.target
+Conflicts=flashnext.service
+
+[Service]
+Type=exec
+User=user
+Group=user
+Environment=HOME=/home/user
+# LD_LIBRARY_PATH / VK_DRIVER_FILES задаёт сам скрипт (см. MESA=…), здесь не задавать.
+Environment=MESA=26
+# 2026-12-10, итог замеров (папка qwen4-node2-bench-2026-12-10 на мастере):
+# MTP 2 с официальной головой Qwen от 07.12 — точность на задачах не хуже (GSM8K/MMLU-Pro/иголки), генерация на глубине +36…58%;
+# 6 слотов x 262144 — 4 агента + 2 места под побочные запросы, никто никого не вытесняет (≈9.5 ГиБ GTT на слот);
+# кэш промптов в RAM выключен — обход бага llama.cpp #27148 (путаница разговоров через пул); в своём слоте кэш работает.
+Environment=MTP=2
+Environment=MTP_FILE=/var/lib/agmind/models/qwen4-35b-a3b-ou/mtp-official-1207-Q8_0.gguf
+Environment=PAR=6
+Environment=CTX=1572864
+Environment=CACHE_RAM=0
+ExecStart=/var/lib/agmind/models/qwen4-vk.sh
+TimeoutStartSec=900
+Restart=on-failure
+RestartSec=15
+OOMScoreAdjust=-500
+LimitNOFILE=65536
+LimitMEMLOCK=infinity
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=qwen4
+
+[Install]
+WantedBy=multi-user.target

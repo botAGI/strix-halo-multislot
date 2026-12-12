@@ -1,0 +1,57 @@
+##### rest-run старт 2026-12-10T11:20:29+02:00
+##### РУКА 3б: MTP 2, кэш RAM выключен, 6 слотов по 262144 (4 агента + 2 места под побочные запросы)
+  [11:20:42] рука m2cr0p6: pid 1390936, VK_DRIVER_FILES=/opt/mesa-26.3.2/share/vulkan/icd.d/radeon_icd.x86_64.json
+  идентичность: OK
+  GTT: 94 GiB, RAM avail: 28 GiB, сбросов GPU: 0, рестартов: 0
+===== accbench canary-m2-cr0-p6 2026-12-10T11:20:42 | build b13134-a32279c8b | slots 6
+== canary: 6 разговоров на 6 потоков, контекст ~64K у каждого, 3 раундов ==
+  раунд 0: c0:ok(кэш 0/54865, 191s)  c1:ok(кэш 0/47675, 55s)  c2:ok(кэш 0/55440, 282s)  c3:ok(кэш 0/65838, 350s)  c4:ok(кэш 0/52184, 224s)  c5:ok(кэш 0/53807, 113s)
+  раунд 1: c0:ok(кэш 54900/54931, 2s)  c1:ok(кэш 47678/47709, 2s)  c2:ok(кэш 55441/55472, 2s)  c3:ok(кэш 65839/65870, 2s)  c4:ok(кэш 52185/52216, 2s)  c5:ok(кэш 53810/53841, 2s)
+  раунд 2: c0:ok(кэш 54952/54983, 3s)  c1:ok(кэш 47731/47762, 3s)  c2:ok(кэш 55493/55523, 3s)  c3:ok(кэш 65891/65921, 3s)  c4:ok(кэш 52238/52269, 3s)  c5:ok(кэш 53862/53893, 3s)
+  раунд 3: c0:ok(кэш 55004/55035, 3s)  c1:ok(кэш 47784/47815, 3s)  c2:ok(кэш 55544/55574, 3s)  c3:ok(кэш 65942/65972, 3s)  c4:ok(кэш 52291/52322, 3s)  c5:ok(кэш 53914/53945, 3s)
+  ИТОГ canary: утечек чужого маркера 0, своих маркеров не назвал 0 из 18
+===== сохранено: /home/user/flashnext-qsa/acc-canary-m2-cr0-p6.json
+  GTT: 94 GiB, RAM avail: 22 GiB, сбросов GPU: 0, рестартов: 0
+##### РУКА 4: старый драйвер Mesa 25, MTP выкл (сравнение математики драйверов)
+  [11:26:55] рука mesa25: pid 1391281, VK_DRIVER_FILES=системный
+  идентичность: OK
+===== accbench lp-mesa25 2026-12-10T11:26:55 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 381 tg=40.1 draft=None/None
+  lp[ 1] short  tokens= 384 tg=40.0 draft=None/None
+  lp[ 2] short  tokens= 381 tg=40.1 draft=None/None
+  lp[ 3] short  tokens= 378 tg=40.0 draft=None/None
+  lp[ 4] short  tokens= 381 tg=40.0 draft=None/None
+  lp[ 5] short  tokens= 378 tg=40.1 draft=None/None
+  lp[ 6] short  tokens= 122 tg=39.9 draft=None/None
+  lp[ 7] short  tokens= 201 tg=40.1 draft=None/None
+  lp[ 8] short  tokens= 349 tg=39.9 draft=None/None
+  lp[ 9] short  tokens= 384 tg=39.9 draft=None/None
+  lp[10] short  tokens= 384 tg=40.1 draft=None/None
+  lp[11] short  tokens= 384 tg=40.1 draft=None/None
+  lp[12] short  tokens= 384 tg=40.1 draft=None/None
+  lp[13] short  tokens= 347 tg=40.2 draft=None/None
+  lp[14] short  tokens= 383 tg=40.1 draft=None/None
+  lp[15] short  tokens= 380 tg=40.1 draft=None/None
+  lp[16] short  tokens= 262 tg=40.0 draft=None/None
+  lp[17] short  tokens= 380 tg=40.0 draft=None/None
+  lp[18] ctx8K  tokens= 384 tg=38.7 draft=None/None
+  lp[19] ctx16K tokens= 384 tg=38.0 draft=None/None
+  lp[20] ctx32K tokens= 384 tg=37.1 draft=None/None
+  lp[21] ctx8K  tokens= 384 tg=38.7 draft=None/None
+  lp[22] ctx16K tokens= 384 tg=38.3 draft=None/None
+  lp[23] ctx32K tokens= 384 tg=37.3 draft=None/None
+===== сохранено: /home/user/flashnext-qsa/acc-lp-mesa25.json
+--- шум (Mesa 26 дважды):
+  итог: полностью одинаковых ответов 22/24, совпавший префикс 8232/8527 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0041, макс 0.1540
+  прибл. KL по top-5: среднее 0.00003, p99 0.00016, макс 0.03346
+  развилки: 2, разрыв у развилки (нат): 0.171 0.351
+--- Mesa 26 vs Mesa 25:
+  итог: полностью одинаковых ответов 18/24, совпавший префикс 6721/8547 токенов
+  |Δlogprob| выбранного токена на совпавшем префиксе: медиана 0.0000, p99 0.0363, макс 0.4473
+  прибл. KL по top-5: среднее 0.00029, p99 0.00494, макс 0.20297
+  развилки: 6, разрыв у развилки (нат): 0.157 0.163 0.175 0.227 0.278 0.411
+  [11:32:26] рука m2: pid 1391560, VK_DRIVER_FILES=/opt/mesa-26.3.2/share/vulkan/icd.d/radeon_icd.x86_64.json
+  идентичность: OK
+##### rest-run: часть acc закончена 2026-12-10T11:32:26+02:00; запускаю mem-run
+##### DONE 2026-12-10T11:53:57+02:00

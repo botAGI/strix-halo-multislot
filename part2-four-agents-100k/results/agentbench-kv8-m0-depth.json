@@ -1,0 +1,100 @@
+{
+ "label": "kv8-m0-depth",
+ "props": {
+  "build_info": "b13134-a32279c8b",
+  "total_slots": 4,
+  "model_alias": "flashnext"
+ },
+ "results": [
+  {
+   "tag": "depth-32K",
+   "ttft_any": 20.37899334199028,
+   "ttft": 20.37899334199028,
+   "wall": 26.754696769989096,
+   "prompt_n": 24526,
+   "cache_n": 13,
+   "prompt_tps": 1206.224978614663,
+   "pred_n": 256,
+   "pred_tps": 40.000746680604706,
+   "gap_max": 0.04805515299085528,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-32K-next",
+   "ttft_any": 0.25039441196713597,
+   "ttft": 0.25039441196713597,
+   "wall": 3.439868399989791,
+   "prompt_n": 32,
+   "cache_n": 24794,
+   "prompt_tps": 148.71339675340064,
+   "pred_n": 128,
+   "pred_tps": 39.83017916994534,
+   "gap_max": 0.03171018301509321,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-128K",
+   "ttft_any": 110.92981260595843,
+   "ttft": 110.92981260595843,
+   "wall": 117.70489372697193,
+   "prompt_n": 101339,
+   "cache_n": 13,
+   "prompt_tps": 914.8529457327783,
+   "pred_n": 256,
+   "pred_tps": 37.657841736053086,
+   "gap_max": 0.049652392975986004,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-128K-next",
+   "ttft_any": 0.32394167996244505,
+   "ttft": 0.32394167996244505,
+   "wall": 2.8209101510001346,
+   "prompt_n": 32,
+   "cache_n": 101607,
+   "prompt_tps": 130.5174199969002,
+   "pred_n": 95,
+   "pred_tps": 37.70193094049071,
+   "gap_max": 0.031417127000167966,
+   "finish": "stop",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-192K",
+   "ttft_any": 231.6762811129447,
+   "ttft": 231.6762811129447,
+   "wall": 239.1214036019519,
+   "prompt_n": 175945,
+   "cache_n": 13,
+   "prompt_tps": 761.1204918735284,
+   "pred_n": 256,
+   "pred_tps": 34.27556641381604,
+   "gap_max": 0.05226057302206755,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  },
+  {
+   "tag": "depth-192K-next",
+   "ttft_any": 0.3914281689794734,
+   "ttft": 0.3914281689794734,
+   "wall": 4.103210375003982,
+   "prompt_n": 32,
+   "cache_n": 176213,
+   "prompt_tps": 117.90019748283079,
+   "pred_n": 128,
+   "pred_tps": 34.26632162909109,
+   "gap_max": 0.03427488700253889,
+   "finish": "length",
+   "error": null,
+   "n_tool_calls": 0
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+===== soak final4 2026-12-10T15:24:26 | 90.0 мин, 4 агентов, история 40→180K, размышления=mix, побочные запросы раз в 20 с
+  [мон      0s] {"t": 0.2, "gtt_mib": 95233, "avail_mib": 29600, "rss_mib": 570, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон     61s] {"t": 60.6, "gtt_mib": 96895, "avail_mib": 27602, "rss_mib": 2519, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    121s] {"t": 121.0, "gtt_mib": 96932, "avail_mib": 26803, "rss_mib": 4986, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    181s] {"t": 181.3, "gtt_mib": 97001, "avail_mib": 25292, "rss_mib": 7120, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    242s] {"t": 241.7, "gtt_mib": 97062, "avail_mib": 24656, "rss_mib": 8016, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @300s] ходов 39 (всего 39), ошибок всего 0, TTFT хода медиана 3.6824828179669566 p95 106.1770299100317; маркеров 6, чужих 0, не своих 0
+  [мон    302s] {"t": 302.1, "gtt_mib": 97317, "avail_mib": 23787, "rss_mib": 8830, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    362s] {"t": 362.4, "gtt_mib": 97317, "avail_mib": 23910, "rss_mib": 8990, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    423s] {"t": 422.8, "gtt_mib": 97351, "avail_mib": 23858, "rss_mib": 9054, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    483s] {"t": 483.1, "gtt_mib": 95901, "avail_mib": 25130, "rss_mib": 9446, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    543s] {"t": 543.4, "gtt_mib": 96217, "avail_mib": 24828, "rss_mib": 9556, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @600s] ходов 65 (всего 104), ошибок всего 0, TTFT хода медиана 2.832675398036372 p95 7.032638560980558; маркеров 20, чужих 0, не своих 0
+  [мон    604s] {"t": 603.8, "gtt_mib": 96217, "avail_mib": 24736, "rss_mib": 9740, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    664s] {"t": 664.1, "gtt_mib": 96217, "avail_mib": 24920, "rss_mib": 9613, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    724s] {"t": 724.5, "gtt_mib": 96260, "avail_mib": 24671, "rss_mib": 9895, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    785s] {"t": 784.8, "gtt_mib": 96349, "avail_mib": 24579, "rss_mib": 9953, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    845s] {"t": 845.2, "gtt_mib": 96402, "avail_mib": 24745, "rss_mib": 9853, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @900s] ходов 55 (всего 159), ошибок всего 0, TTFT хода медиана 3.5071157710044645 p95 10.912600527983159; маркеров 31, чужих 0, не своих 0
+  [мон    906s] {"t": 905.5, "gtt_mib": 96492, "avail_mib": 24402, "rss_mib": 10118, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон    966s] {"t": 965.9, "gtt_mib": 96578, "avail_mib": 24247, "rss_mib": 10240, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1026s] {"t": 1026.2, "gtt_mib": 96662, "avail_mib": 24214, "rss_mib": 10235, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1087s] {"t": 1086.6, "gtt_mib": 96662, "avail_mib": 24121, "rss_mib": 10523, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1147s] {"t": 1146.9, "gtt_mib": 96662, "avail_mib": 23487, "rss_mib": 11192, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @1200s] ходов 47 (всего 206), ошибок всего 0, TTFT хода медиана 4.061546241049655 p95 10.185833245981485; маркеров 40, чужих 0, не своих 0
+  [мон   1207s] {"t": 1207.3, "gtt_mib": 96662, "avail_mib": 23461, "rss_mib": 11263, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1268s] {"t": 1267.6, "gtt_mib": 96662, "avail_mib": 23454, "rss_mib": 11267, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1328s] {"t": 1328.0, "gtt_mib": 96662, "avail_mib": 24326, "rss_mib": 10586, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1388s] {"t": 1388.3, "gtt_mib": 96662, "avail_mib": 24176, "rss_mib": 10834, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1449s] {"t": 1448.7, "gtt_mib": 96662, "avail_mib": 24040, "rss_mib": 11002, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @1500s] ходов 48 (всего 254), ошибок всего 0, TTFT хода медиана 4.305373075010721 p95 8.634046426974237; маркеров 49, чужих 0, не своих 0
+  [мон   1509s] {"t": 1509.0, "gtt_mib": 96662, "avail_mib": 23417, "rss_mib": 11644, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1569s] {"t": 1569.4, "gtt_mib": 96662, "avail_mib": 23386, "rss_mib": 11812, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1630s] {"t": 1629.8, "gtt_mib": 96662, "avail_mib": 23250, "rss_mib": 11984, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1690s] {"t": 1690.1, "gtt_mib": 96662, "avail_mib": 23261, "rss_mib": 12054, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1750s] {"t": 1750.5, "gtt_mib": 96662, "avail_mib": 23351, "rss_mib": 11981, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @1800s] ходов 32 (всего 286), ошибок всего 0, TTFT хода медиана 3.0903252529678866 p95 6.7963536200113595; маркеров 55, чужих 0, не своих 0
+  [мон   1811s] {"t": 1810.7, "gtt_mib": 96662, "avail_mib": 24025, "rss_mib": 11362, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1871s] {"t": 1871.1, "gtt_mib": 96662, "avail_mib": 23590, "rss_mib": 11814, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1931s] {"t": 1931.4, "gtt_mib": 96662, "avail_mib": 23403, "rss_mib": 12084, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   1992s] {"t": 1991.8, "gtt_mib": 96662, "avail_mib": 23518, "rss_mib": 11994, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2052s] {"t": 2052.1, "gtt_mib": 96662, "avail_mib": 23587, "rss_mib": 11974, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @2100s] ходов 22 (всего 308), ошибок всего 0, TTFT хода медиана 3.719007884967141 p95 7.1819977019913495; маркеров 60, чужих 0, не своих 0
+  [мон   2112s] {"t": 2112.3, "gtt_mib": 96662, "avail_mib": 23583, "rss_mib": 12035, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2173s] {"t": 2172.7, "gtt_mib": 96662, "avail_mib": 24326, "rss_mib": 11333, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2233s] {"t": 2233.0, "gtt_mib": 96662, "avail_mib": 23794, "rss_mib": 11844, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2293s] {"t": 2293.4, "gtt_mib": 96662, "avail_mib": 23052, "rss_mib": 12578, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2354s] {"t": 2353.7, "gtt_mib": 96662, "avail_mib": 23385, "rss_mib": 12430, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @2400s] ходов 29 (всего 337), ошибок всего 0, TTFT хода медиана 3.188007730001118 p95 8.590947289951146; маркеров 66, чужих 0, не своих 0
+  [мон   2414s] {"t": 2414.1, "gtt_mib": 96662, "avail_mib": 23402, "rss_mib": 12415, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2474s] {"t": 2474.4, "gtt_mib": 96662, "avail_mib": 23553, "rss_mib": 12338, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2535s] {"t": 2534.8, "gtt_mib": 96662, "avail_mib": 23412, "rss_mib": 12462, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2595s] {"t": 2595.1, "gtt_mib": 91859, "avail_mib": 28763, "rss_mib": 12042, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2656s] {"t": 2655.5, "gtt_mib": 91859, "avail_mib": 28484, "rss_mib": 12355, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @2700s] ходов 26 (всего 363), ошибок всего 0, TTFT хода медиана 3.6080391409923322 p95 6.784712384978775; маркеров 71, чужих 0, не своих 0
+  [мон   2716s] {"t": 2715.8, "gtt_mib": 91977, "avail_mib": 27939, "rss_mib": 12762, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2776s] {"t": 2776.2, "gtt_mib": 91977, "avail_mib": 27997, "rss_mib": 12822, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2836s] {"t": 2836.5, "gtt_mib": 92320, "avail_mib": 27639, "rss_mib": 12873, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2897s] {"t": 2896.9, "gtt_mib": 91777, "avail_mib": 28043, "rss_mib": 13055, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   2957s] {"t": 2957.2, "gtt_mib": 91777, "avail_mib": 28393, "rss_mib": 12748, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @3000s] ходов 16 (всего 379), ошибок всего 0, TTFT хода медиана 2.564513597986661 p95 29.16563922498608; маркеров 75, чужих 0, не своих 0
+  [мон   3018s] {"t": 3017.6, "gtt_mib": 91977, "avail_mib": 28592, "rss_mib": 12385, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3078s] {"t": 3077.9, "gtt_mib": 91461, "avail_mib": 28981, "rss_mib": 12562, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3138s] {"t": 3138.3, "gtt_mib": 91753, "avail_mib": 28286, "rss_mib": 13010, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3199s] {"t": 3198.6, "gtt_mib": 91835, "avail_mib": 28062, "rss_mib": 13178, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3259s] {"t": 3259.0, "gtt_mib": 92002, "avail_mib": 27901, "rss_mib": 13242, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @3300s] ходов 29 (всего 408), ошибок всего 0, TTFT хода медиана 4.33129982301034 p95 8.707571564009413; маркеров 80, чужих 0, не своих 0
+  [мон   3319s] {"t": 3319.3, "gtt_mib": 92041, "avail_mib": 28053, "rss_mib": 13102, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3380s] {"t": 3379.7, "gtt_mib": 91591, "avail_mib": 29121, "rss_mib": 12544, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3440s] {"t": 3440.0, "gtt_mib": 91672, "avail_mib": 28746, "rss_mib": 12840, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3500s] {"t": 3500.4, "gtt_mib": 91711, "avail_mib": 28578, "rss_mib": 13029, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3561s] {"t": 3560.7, "gtt_mib": 91711, "avail_mib": 28575, "rss_mib": 13094, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @3600s] ходов 21 (всего 429), ошибок всего 0, TTFT хода медиана 4.2317012380226515 p95 6.807716012001038; маркеров 85, чужих 0, не своих 0
+  [мон   3621s] {"t": 3621.1, "gtt_mib": 91769, "avail_mib": 28312, "rss_mib": 13339, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3681s] {"t": 3681.4, "gtt_mib": 92158, "avail_mib": 28270, "rss_mib": 13051, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3742s] {"t": 3741.8, "gtt_mib": 92158, "avail_mib": 28199, "rss_mib": 13176, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3802s] {"t": 3802.2, "gtt_mib": 91801, "avail_mib": 28010, "rss_mib": 13759, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3862s] {"t": 3862.5, "gtt_mib": 91847, "avail_mib": 28097, "rss_mib": 13674, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @3900s] ходов 22 (всего 451), ошибок всего 0, TTFT хода медиана 3.9491755189956166 p95 9.797111188992858; маркеров 89, чужих 0, не своих 0
+  [мон   3923s] {"t": 3922.8, "gtt_mib": 91847, "avail_mib": 28082, "rss_mib": 13745, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   3983s] {"t": 3983.2, "gtt_mib": 91643, "avail_mib": 28220, "rss_mib": 13857, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4044s] {"t": 4043.5, "gtt_mib": 91595, "avail_mib": 28996, "rss_mib": 13153, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4104s] {"t": 4103.9, "gtt_mib": 91763, "avail_mib": 28574, "rss_mib": 13475, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4164s] {"t": 4164.2, "gtt_mib": 92204, "avail_mib": 27911, "rss_mib": 13722, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @4200s] ходов 20 (всего 471), ошибок всего 0, TTFT хода медиана 3.7637429690221325 p95 16.119942796998657; маркеров 91, чужих 0, не своих 0
+  [мон   4225s] {"t": 4224.6, "gtt_mib": 92204, "avail_mib": 27916, "rss_mib": 13780, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4285s] {"t": 4284.9, "gtt_mib": 91770, "avail_mib": 28278, "rss_mib": 13894, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4345s] {"t": 4345.3, "gtt_mib": 92236, "avail_mib": 27734, "rss_mib": 13997, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4406s] {"t": 4405.6, "gtt_mib": 92330, "avail_mib": 28114, "rss_mib": 13566, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4466s] {"t": 4466.0, "gtt_mib": 92330, "avail_mib": 28861, "rss_mib": 12842, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @4500s] ходов 17 (всего 488), ошибок всего 0, TTFT хода медиана 3.298833414039109 p95 32.40409778797766; маркеров 96, чужих 0, не своих 0
+  [мон   4526s] {"t": 4526.3, "gtt_mib": 91710, "avail_mib": 28511, "rss_mib": 13820, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4587s] {"t": 4586.7, "gtt_mib": 91687, "avail_mib": 28601, "rss_mib": 13776, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4647s] {"t": 4647.0, "gtt_mib": 91687, "avail_mib": 28457, "rss_mib": 13939, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4707s] {"t": 4707.4, "gtt_mib": 91687, "avail_mib": 28666, "rss_mib": 13779, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4768s] {"t": 4767.7, "gtt_mib": 91687, "avail_mib": 28616, "rss_mib": 13889, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @4800s] ходов 47 (всего 535), ошибок всего 0, TTFT хода медиана 2.872364597977139 p95 6.615185394999571; маркеров 105, чужих 0, не своих 0
+  [мон   4828s] {"t": 4828.0, "gtt_mib": 92287, "avail_mib": 28109, "rss_mib": 13773, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4888s] {"t": 4888.4, "gtt_mib": 91524, "avail_mib": 28751, "rss_mib": 13955, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   4949s] {"t": 4948.7, "gtt_mib": 91524, "avail_mib": 28754, "rss_mib": 14006, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   5009s] {"t": 5009.1, "gtt_mib": 92171, "avail_mib": 28099, "rss_mib": 14026, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   5069s] {"t": 5069.4, "gtt_mib": 91627, "avail_mib": 28081, "rss_mib": 14590, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @5100s] ходов 35 (всего 570), ошибок всего 0, TTFT хода медиана 3.4290123149985448 p95 9.314798459003214; маркеров 111, чужих 0, не своих 0
+  [мон   5130s] {"t": 5129.8, "gtt_mib": 91627, "avail_mib": 27997, "rss_mib": 14617, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   5190s] {"t": 5190.1, "gtt_mib": 92113, "avail_mib": 27731, "rss_mib": 14508, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   5250s] {"t": 5250.5, "gtt_mib": 91550, "avail_mib": 28358, "rss_mib": 14464, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   5311s] {"t": 5310.8, "gtt_mib": 91577, "avail_mib": 28072, "rss_mib": 14768, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [мон   5371s] {"t": 5371.2, "gtt_mib": 91732, "avail_mib": 28117, "rss_mib": 14590, "gpu_resets": 0, "restarts": 0, "pid": 1402365}
+  [итог 5 мин @5400s] ходов 45 (всего 615), ошибок всего 0, TTFT хода медиана 3.3059483349788934 p95 5.591377439035568; маркеров 121, чужих 0, не своих 0
+===== ИТОГ soak: ходов 619, побочных 224, ошибок запросов 0, вызовов инструментов 736 | TTFT хода: медиана 3.3540039460058324, p95 9.135714134958107, макс 149.16727251297561 | маркеров 121: своих 121, чужих 0 | сбросов GPU 0, перезапусков 0, смена PID: False | рост после 15 мин: RSS 4472 МиБ, GTT -4760 МиБ
+   оборванных лимитом вызовов (не легли в историю): 0
+===== сохранено: /home/user/flashnext-qsa/soak-final4.json

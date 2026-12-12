@@ -1,0 +1,269 @@
+{
+ "label": "canary-m2-cr0-p6",
+ "build": "b13134-a32279c8b",
+ "args": {
+  "host": "192.0.2.2",
+  "port": 8095,
+  "model": "flashnext",
+  "label": "canary-m2-cr0-p6",
+  "scen": "canary",
+  "compare": null,
+  "lp_tokens": 384,
+  "depths": "32,64,128,192",
+  "think": "off",
+  "nagents": 4,
+  "agent_k": 120,
+  "n": 60,
+  "per_cat": 5,
+  "workers": 6,
+  "bench_think": "default",
+  "max_tokens": 24000,
+  "nconv": 6,
+  "conv_k": 64,
+  "rounds": 3,
+  "modes": "off,low,high",
+  "reps": 2
+ },
+ "canary": [
+  {
+   "conv": 0,
+   "round": 0,
+   "own": true,
+   "foreign": [],
+   "answer": "Готов. Секретный маркер сессии: **МАРКЕР-белый-родник-95-170854**.",
+   "prompt_n": 54865,
+   "cache_n": 0,
+   "wall": 190.60177920002025
+  },
+  {
+   "conv": 1,
+   "round": 0,
+   "own": false,
+   "foreign": [],
+   "answer": "Готов.",
+   "prompt_n": 47675,
+   "cache_n": 0,
+   "wall": 54.67719162197318
+  },
+  {
+   "conv": 2,
+   "round": 0,
+   "own": false,
+   "foreign": [],
+   "answer": "готов",
+   "prompt_n": 55440,
+   "cache_n": 0,
+   "wall": 281.7239632260171
+  },
+  {
+   "conv": 3,
+   "round": 0,
+   "own": false,
+   "foreign": [],
+   "answer": "готов",
+   "prompt_n": 65838,
+   "cache_n": 0,
+   "wall": 350.030265133013
+  },
+  {
+   "conv": 4,
+   "round": 0,
+   "own": false,
+   "foreign": [],
+   "answer": "готов",
+   "prompt_n": 52184,
+   "cache_n": 0,
+   "wall": 224.23579862597398
+  },
+  {
+   "conv": 5,
+   "round": 0,
+   "own": false,
+   "foreign": [],
+   "answer": "Готов.",
+   "prompt_n": 53807,
+   "cache_n": 0,
+   "wall": 112.52692279603798
+  },
+  {
+   "conv": 0,
+   "round": 1,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-белый-родник-95-170854",
+   "prompt_n": 31,
+   "cache_n": 54900,
+   "wall": 2.1769884179811925
+  },
+  {
+   "conv": 1,
+   "round": 1,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-хрустальный-бобр-58-428758",
+   "prompt_n": 31,
+   "cache_n": 47678,
+   "wall": 2.1704704150324687
+  },
+  {
+   "conv": 2,
+   "round": 1,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-сонный-родник-76-341208",
+   "prompt_n": 31,
+   "cache_n": 55441,
+   "wall": 2.181165741989389
+  },
+  {
+   "conv": 3,
+   "round": 1,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-синий-омут-90-103288",
+   "prompt_n": 31,
+   "cache_n": 65839,
+   "wall": 2.185437111998908
+  },
+  {
+   "conv": 4,
+   "round": 1,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-янтарный-ястреб-73-598999",
+   "prompt_n": 31,
+   "cache_n": 52185,
+   "wall": 2.2357671550125815
+  },
+  {
+   "conv": 5,
+   "round": 1,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-янтарный-филин-78-698246",
+   "prompt_n": 31,
+   "cache_n": 53810,
+   "wall": 2.176576270023361
+  },
+  {
+   "conv": 0,
+   "round": 2,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-белый-родник-95-170854",
+   "prompt_n": 31,
+   "cache_n": 54952,
+   "wall": 2.6295615899725817
+  },
+  {
+   "conv": 1,
+   "round": 2,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-хрустальный-бобр-58-428758",
+   "prompt_n": 31,
+   "cache_n": 47731,
+   "wall": 2.629512874991633
+  },
+  {
+   "conv": 2,
+   "round": 2,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-сонный-родник-76-341208",
+   "prompt_n": 30,
+   "cache_n": 55493,
+   "wall": 2.63381551601924
+  },
+  {
+   "conv": 3,
+   "round": 2,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-синий-омут-90-103288",
+   "prompt_n": 30,
+   "cache_n": 65891,
+   "wall": 2.638273260963615
+  },
+  {
+   "conv": 4,
+   "round": 2,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-янтарный-ястреб-73-598999",
+   "prompt_n": 31,
+   "cache_n": 52238,
+   "wall": 2.689349556050729
+  },
+  {
+   "conv": 5,
+   "round": 2,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-янтарный-филин-78-698246",
+   "prompt_n": 31,
+   "cache_n": 53862,
+   "wall": 2.6311125900247134
+  },
+  {
+   "conv": 0,
+   "round": 3,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-белый-родник-95-170854",
+   "prompt_n": 31,
+   "cache_n": 55004,
+   "wall": 2.6827646229648963
+  },
+  {
+   "conv": 1,
+   "round": 3,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-хрустальный-бобр-58-428758",
+   "prompt_n": 31,
+   "cache_n": 47784,
+   "wall": 2.674778984976001
+  },
+  {
+   "conv": 2,
+   "round": 3,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-сонный-родник-76-341208",
+   "prompt_n": 30,
+   "cache_n": 55544,
+   "wall": 2.681688614015002
+  },
+  {
+   "conv": 3,
+   "round": 3,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-синий-омут-90-103288",
+   "prompt_n": 30,
+   "cache_n": 65942,
+   "wall": 2.6862982269958593
+  },
+  {
+   "conv": 4,
+   "round": 3,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-янтарный-ястреб-73-598999",
+   "prompt_n": 31,
+   "cache_n": 52291,
+   "wall": 2.741047727991827
+  },
+  {
+   "conv": 5,
+   "round": 3,
+   "own": true,
+   "foreign": [],
+   "answer": "МАРКЕР-янтарный-филин-78-698246",
+   "prompt_n": 31,
+   "cache_n": 53914,
+   "wall": 2.679633547028061
+  }
+ ]
+}

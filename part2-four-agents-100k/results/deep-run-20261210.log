@@ -1,0 +1,97 @@
+##### MTP=0  2026-12-10T06:38:16+02:00
+===== agentbench deep-mtp0-depth 2026-12-10T06:39:08 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 20.19  prompt_n=24474   cache_n=64      pp=1214    pred_n=256   tg=40.5   wall=26.49   gap_max=0.03  length
+  depth-32K-next             ttft=  0.24  prompt_n=32      cache_n=24793   pp=151     pred_n=128   tg=40.5   wall=3.37    gap_max=0.03  length
+== depth: свежий контекст 64K, один поток ==
+  depth-64K                  ttft= 45.08  prompt_n=48490   cache_n=64      pp=1082    pred_n=256   tg=38.7   wall=51.68   gap_max=0.05  length
+  depth-64K-next             ttft=  0.27  prompt_n=32      cache_n=48809   pp=143     pred_n=128   tg=38.6   wall=3.56    gap_max=0.03  length
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=111.12  prompt_n=101289  cache_n=64      pp=915     pred_n=256   tg=35.3   wall=118.35  gap_max=0.05  length
+  depth-128K-next            ttft=  0.32  prompt_n=32      cache_n=101608  pp=131     pred_n=128   tg=35.4   wall=3.91    gap_max=0.03  length
+== depth: свежий контекст 192K, один поток ==
+  depth-192K                 ttft=232.48  prompt_n=175945  cache_n=13      pp=759     pred_n=256   tg=31.2   wall=240.67  gap_max=0.06  length
+  depth-192K-next            ttft=  0.39  prompt_n=32      cache_n=176213  pp=117     pred_n=128   tg=31.3   wall=4.46    gap_max=0.04  length
+== depth: свежий контекст 256K, один поток ==
+  depth-256K                 ttft=312.78  prompt_n=220566  cache_n=64      pp=710     pred_n=256   tg=29.2   wall=321.54  gap_max=0.06  length
+  depth-256K-next            ttft=  2.28  prompt_n=32      cache_n=220885  pp=114     pred_n=128   tg=29.3   wall=6.63    gap_max=0.04  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-deep-mtp0-depth.json
+  GTT после лестницы: 68 GiB, сбросов GPU: 0
+===== agentbench deep-mtp0-deep 2026-12-10T06:52:10 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== deep: 4 агентов x ~120K контекста, приход с шагом 20.0 с, 4 ходов по ~2K новых токенов ==
+  deep-a3-t0                 ttft=115.58  prompt_n=99706   cache_n=13      pp=868     pred_n=300   tg=0.8    wall=481.83  gap_max=3.66  length
+  deep-a2-t0                 ttft=248.06  prompt_n=112408  cache_n=64      pp=457     pred_n=300   tg=1.2    wall=506.86  gap_max=3.52  length
+  deep-a0-t0                 ttft=401.54  prompt_n=119581  cache_n=64      pp=299     pred_n=300   tg=2.0    wall=551.55  gap_max=3.35  length
+  deep-a1-t0                 ttft=511.38  prompt_n=108481  cache_n=64      pp=794     pred_n=300   tg=11.5   wall=537.45  gap_max=2.42  length
+  deep-a3-t1                 ttft=  2.63  prompt_n=1494    cache_n=100018  pp=594     pred_n=300   tg=11.2   wall=29.29   gap_max=2.78  length
+  deep-a2-t1                 ttft=  2.67  prompt_n=1425    cache_n=112771  pp=566     pred_n=300   tg=11.0   wall=29.94   gap_max=2.89  length
+  deep-a0-t1                 ttft=  2.87  prompt_n=1560    cache_n=119944  pp=573     pred_n=300   tg=10.4   wall=31.73   gap_max=3.26  length
+  deep-a1-t1                 ttft=  3.16  prompt_n=1749    cache_n=108844  pp=574     pred_n=300   tg=10.0   wall=33.06   gap_max=3.33  length
+  deep-a3-t2                 ttft=  3.25  prompt_n=1976    cache_n=101811  pp=630     pred_n=300   tg=10.3   wall=32.28   gap_max=3.33  length
+  deep-a2-t2                 ttft=  4.46  prompt_n=2419    cache_n=114495  pp=561     pred_n=300   tg=11.0   wall=31.69   gap_max=3.33  length
+  deep-a0-t2                 ttft=  4.22  prompt_n=2191    cache_n=121803  pp=539     pred_n=300   tg=11.3   wall=30.65   gap_max=2.91  length
+  deep-a1-t2                 ttft=  2.22  prompt_n=1187    cache_n=110892  pp=565     pred_n=300   tg=10.7   wall=30.05   gap_max=3.16  length
+  deep-a3-t3                 ttft=  2.55  prompt_n=1428    cache_n=104086  pp=586     pred_n=300   tg=10.5   wall=31.16   gap_max=3.16  length
+  deep-a2-t3                 ttft=  3.35  prompt_n=1884    cache_n=117213  pp=590     pred_n=300   tg=10.7   wall=31.31   gap_max=3.16  length
+  deep-a0-t3                 ttft=  3.60  prompt_n=1979    cache_n=124293  pp=574     pred_n=300   tg=10.6   wall=31.87   gap_max=3.18  length
+  deep-a1-t3                 ttft=  3.23  prompt_n=1828    cache_n=112378  pp=586     pred_n=300   tg=10.7   wall=31.19   gap_max=3.18  length
+  deep-a3-t4                 ttft=  2.69  prompt_n=1537    cache_n=105813  pp=597     pred_n=300   tg=10.5   wall=31.09   gap_max=3.18  length
+  deep-a2-t4                 ttft=  3.93  prompt_n=2110    cache_n=119396  pp=559     pred_n=300   tg=12.3   wall=28.30   gap_max=2.63  length
+  deep-a0-t4                 ttft=  2.87  prompt_n=1518    cache_n=126571  pp=559     pred_n=300   tg=14.3   wall=23.85   gap_max=2.63  length
+  deep-a1-t4                 ttft=  3.00  prompt_n=1790    cache_n=114505  pp=621     pred_n=300   tg=18.2   wall=19.42   gap_max=0.09  length
+  deep-a0  первый ход: TTFT 401.54 (prompt_n 119581, pp 299) | след. ходы: TTFT медиана 3.60 макс 4.22 | генерация на глубине: 10.4 11.3 10.6 14.3 ток/с | gap_max 3.35
+  deep-a1  первый ход: TTFT 511.38 (prompt_n 108481, pp 794) | след. ходы: TTFT медиана 3.16 макс 3.23 | генерация на глубине: 10.0 10.7 10.7 18.2 ток/с | gap_max 3.33
+  deep-a2  первый ход: TTFT 248.06 (prompt_n 112408, pp 457) | след. ходы: TTFT медиана 3.93 макс 4.46 | генерация на глубине: 11.0 11.0 10.7 12.3 ток/с | gap_max 3.52
+  deep-a3  первый ход: TTFT 115.58 (prompt_n 99706, pp 868) | след. ходы: TTFT медиана 2.69 макс 3.25 | генерация на глубине: 11.2 10.3 10.5 10.5 ток/с | gap_max 3.66
+  -> 4 агентов закончили за 671.2 с
+===== сохранено: /home/user/flashnext-qsa/agentbench-deep-mtp0-deep.json
+  GTT после 4×120K: 68 GiB, RAM avail: 44 GiB, сбросов GPU: 0, рестартов службы: 0
+##### MTP=2 (голова 1207) 2026-12-10T07:03:36+02:00
+===== agentbench deep-mtp2-depth 2026-12-10T07:04:21 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 22.69  prompt_n=24475   cache_n=64      pp=1081    pred_n=256   tg=55.2   wall=27.31   gap_max=0.05  length
+  depth-32K-next             ttft=  0.26  prompt_n=32      cache_n=24794   pp=141     pred_n=128   tg=50.1   wall=2.79    gap_max=0.05  length
+== depth: свежий контекст 64K, один поток ==
+  depth-64K                  ttft= 50.38  prompt_n=48488   cache_n=64      pp=968     pred_n=256   tg=55.7   wall=54.96   gap_max=0.07  length
+  depth-64K-next             ttft=  0.28  prompt_n=31      cache_n=48807   pp=130     pred_n=128   tg=50.5   wall=2.80    gap_max=0.05  length
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=123.72  prompt_n=101289  cache_n=64      pp=822     pred_n=256   tg=48.8   wall=128.96  gap_max=0.05  length
+  depth-128K-next            ttft=  0.35  prompt_n=32      cache_n=101608  pp=117     pred_n=128   tg=51.0   wall=2.85    gap_max=0.05  length
+== depth: свежий контекст 192K, один поток ==
+  depth-192K                 ttft=260.97  prompt_n=175946  cache_n=13      pp=676     pred_n=256   tg=49.4   wall=266.14  gap_max=0.06  length
+  depth-192K-next            ttft=  0.45  prompt_n=32      cache_n=176214  pp=102     pred_n=128   tg=43.6   wall=3.37    gap_max=0.06  length
+== depth: свежий контекст 256K, один поток ==
+  depth-256K                 ttft=352.03  prompt_n=220567  cache_n=64      pp=631     pred_n=256   tg=43.7   wall=357.88  gap_max=0.06  length
+  depth-256K-next            ttft=  2.49  prompt_n=32      cache_n=220886  pp=95      pred_n=128   tg=38.0   wall=5.84    gap_max=0.06  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-deep-mtp2-depth.json
+  GTT после лестницы: 75 GiB, сбросов GPU: 0
+===== agentbench deep-mtp2-deep 2026-12-10T07:18:35 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== deep: 4 агентов x ~120K контекста, приход с шагом 20.0 с, 4 ходов по ~2K новых токенов ==
+  deep-a3-t0                 ttft=124.84  prompt_n=99705   cache_n=13      pp=800     pred_n=300   tg=0.9    wall=456.64  gap_max=3.95  length
+  deep-a2-t0                 ttft=272.35  prompt_n=112408  cache_n=64      pp=416     pred_n=300   tg=1.1    wall=546.18  gap_max=3.75  length
+  deep-a0-t0                 ttft=436.84  prompt_n=119583  cache_n=64      pp=275     pred_n=300   tg=1.9    wall=593.90  gap_max=3.75  length
+  deep-a3-t1                 ttft= 12.68  prompt_n=1494    cache_n=100017  pp=157     pred_n=300   tg=4.3    wall=82.61   gap_max=3.75  length
+  deep-a1-t0                 ttft=562.78  prompt_n=108481  cache_n=64      pp=697     pred_n=300   tg=12.5   wall=586.72  gap_max=3.08  length
+  deep-a2-t1                 ttft=  3.01  prompt_n=1425    cache_n=112771  pp=498     pred_n=300   tg=12.5   wall=26.96   gap_max=3.08  length
+  deep-a0-t1                 ttft=  3.22  prompt_n=1560    cache_n=119946  pp=507     pred_n=300   tg=12.6   wall=26.98   gap_max=3.48  length
+  deep-a3-t2                 ttft=  3.74  prompt_n=1976    cache_n=101810  pp=546     pred_n=300   tg=11.9   wall=28.87   gap_max=3.59  length
+  deep-a1-t1                 ttft=  3.59  prompt_n=1749    cache_n=108844  pp=505     pred_n=300   tg=12.0   wall=28.55   gap_max=3.59  length
+  deep-a2-t2                 ttft=  5.20  prompt_n=2419    cache_n=114495  pp=479     pred_n=300   tg=12.7   wall=28.78   gap_max=3.59  length
+  deep-a0-t2                 ttft=  5.06  prompt_n=2190    cache_n=121805  pp=446     pred_n=300   tg=14.3   wall=26.01   gap_max=3.14  length
+  deep-a3-t3                 ttft=  3.02  prompt_n=1428    cache_n=104085  pp=494     pred_n=300   tg=13.6   wall=24.97   gap_max=3.43  length
+  deep-a1-t2                 ttft=  2.53  prompt_n=1187    cache_n=110892  pp=494     pred_n=300   tg=13.2   wall=25.19   gap_max=3.44  length
+  deep-a2-t3                 ttft=  3.86  prompt_n=1883    cache_n=117213  pp=507     pred_n=300   tg=13.0   wall=26.91   gap_max=3.44  length
+  deep-a0-t3                 ttft=  4.14  prompt_n=1979    cache_n=124294  pp=496     pred_n=300   tg=13.1   wall=27.00   gap_max=3.43  length
+  deep-a3-t4                 ttft=  3.06  prompt_n=1537    cache_n=105812  pp=523     pred_n=300   tg=13.0   wall=26.08   gap_max=3.43  length
+  deep-a1-t3                 ttft=  3.70  prompt_n=1828    cache_n=112378  pp=512     pred_n=300   tg=15.5   wall=22.96   gap_max=3.43  length
+  deep-a2-t4                 ttft=  4.72  prompt_n=2110    cache_n=119395  pp=462     pred_n=300   tg=16.0   wall=23.47   gap_max=2.80  length
+  deep-a0-t4                 ttft=  3.32  prompt_n=1518    cache_n=126572  pp=478     pred_n=300   tg=19.7   wall=18.52   gap_max=2.80  length
+  deep-a1-t4                 ttft=  4.20  prompt_n=1790    cache_n=114505  pp=549     pred_n=300   tg=39.3   wall=11.81   gap_max=0.12  length
+  deep-a0  первый ход: TTFT 436.84 (prompt_n 119583, pp 275) | след. ходы: TTFT медиана 4.14 макс 5.06 | генерация на глубине: 12.6 14.3 13.1 19.7 ток/с | gap_max 3.75
+  deep-a1  первый ход: TTFT 562.78 (prompt_n 108481, pp 697) | след. ходы: TTFT медиана 3.70 макс 4.20 | генерация на глубине: 12.0 13.2 15.5 39.3 ток/с | gap_max 3.59
+  deep-a2  первый ход: TTFT 272.35 (prompt_n 112408, pp 416) | след. ходы: TTFT медиана 4.72 макс 5.20 | генерация на глубине: 12.5 12.7 13.0 16.0 ток/с | gap_max 3.75
+  deep-a3  первый ход: TTFT 124.84 (prompt_n 99705, pp 800) | след. ходы: TTFT медиана 3.74 макс 12.68 | генерация на глубине: 4.3 11.9 13.6 13.0 ток/с | gap_max 3.95
+  -> 4 агентов закончили за 695.2 с
+===== сохранено: /home/user/flashnext-qsa/agentbench-deep-mtp2-deep.json
+  GTT после 4×120K: 74 GiB, RAM avail: 40 GiB, сбросов GPU: 0, рестартов службы: 0
+##### DONE 2026-12-10T07:30:14+02:00

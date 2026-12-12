@@ -1,0 +1,153 @@
+##### mem-run старт 2026-12-10T11:32:31+02:00
+===== сохранено: /home/user/flashnext-qsa/acc-canary-m2-cr0.json
+  GTT: 75 GiB, RAM avail: 45 GiB, сбросов GPU: 0, рестартов: 0
+##### РУКА 3б: MTP 2, кэш RAM выключен, 6 слотов по 262144 (4 агента + 2 места под побочные запросы)
+##### РУКА A: 8 слотов по 131072 (общий контекст как у 4x262144), MTP 2, кэш RAM выкл
+  [11:32:42] рука p8: pid 1391714
+  идентичность: OK
+  [8 слотов, после старта] GTT: 74 GiB, RAM avail: 47 GiB, сбросов GPU: 0
+===== agentbench mem-p8 2026-12-10T11:32:42 | build b13134-a32279c8b | slots 8 | n_ctx/slot 131072 | corpus 4247320 chars from 40 files
+== dconc: 1 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc1-s0                  ttft=  0.33  prompt_n=110     cache_n=13      pp=340     pred_n=400   tg=60.5   wall=6.92    gap_max=0.05  length
+  -> 1 потоков: 400 ток, окно генерации 6.6 с, суммарно 60.7 ток/с, на поток 60.7
+== dconc: 2 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc2-s0                  ttft=  0.33  prompt_n=61      cache_n=64      pp=188     pred_n=400   tg=43.7   wall=9.45    gap_max=0.18  length
+  dconc2-s1                  ttft=  0.60  prompt_n=125     cache_n=0       pp=285     pred_n=400   tg=45.1   wall=9.45    gap_max=0.07  length
+  -> 2 потоков: 800 ток, окно генерации 9.1 с, суммарно 87.7 ток/с, на поток 43.9
+== dconc: 3 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc3-s0                  ttft=  0.73  prompt_n=61      cache_n=64      pp=84      pred_n=400   tg=32.7   wall=12.93   gap_max=0.10  length
+  dconc3-s1                  ttft=  0.83  prompt_n=126     cache_n=0       pp=160     pred_n=400   tg=32.3   wall=13.18   gap_max=0.08  length
+  dconc3-s2                  ttft=  0.73  prompt_n=60      cache_n=64      pp=85      pred_n=400   tg=32.3   wall=13.07   gap_max=0.10  length
+  -> 3 потоков: 1200 ток, окно генерации 12.3 с, суммарно 97.2 ток/с, на поток 32.4
+== dconc: 4 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc4-s0                  ttft=  1.01  prompt_n=124     cache_n=0       pp=248     pred_n=400   tg=30.5   wall=14.10   gap_max=0.11  length
+  dconc4-s1                  ttft=  0.70  prompt_n=61      cache_n=64      pp=93      pred_n=400   tg=29.6   wall=14.17   gap_max=0.19  length
+  dconc4-s2                  ttft=  0.70  prompt_n=60      cache_n=64      pp=89      pred_n=400   tg=29.5   wall=14.25   gap_max=0.19  length
+  dconc4-s3                  ttft=  0.70  prompt_n=60      cache_n=64      pp=86      pred_n=400   tg=30.3   wall=13.85   gap_max=0.19  length
+  -> 4 потоков: 1600 ток, окно генерации 13.5 с, суммарно 118.1 ток/с, на поток 29.5
+== dconc: 5 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc5-s0                  ttft=  0.82  prompt_n=60      cache_n=64      pp=75      pred_n=400   tg=27.7   wall=15.23   gap_max=0.26  length
+  dconc5-s1                  ttft=  0.82  prompt_n=60      cache_n=64      pp=73      pred_n=400   tg=27.2   wall=15.48   gap_max=0.26  length
+  dconc5-s2                  ttft=  1.08  prompt_n=59      cache_n=64      pp=83      pred_n=400   tg=27.0   wall=15.86   gap_max=0.17  length
+  dconc5-s3                  ttft=  1.08  prompt_n=60      cache_n=64      pp=81      pred_n=400   tg=26.7   wall=16.02   gap_max=0.17  length
+  dconc5-s4                  ttft=  1.21  prompt_n=124     cache_n=0       pp=156     pred_n=400   tg=26.4   wall=16.33   gap_max=0.17  length
+  -> 5 потоков: 2000 ток, окно генерации 15.1 с, суммарно 132.3 ток/с, на поток 26.5
+== dconc: 6 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc6-s0                  ttft=  1.12  prompt_n=61      cache_n=64      pp=58      pred_n=400   tg=23.6   wall=18.02   gap_max=0.25  length
+  dconc6-s1                  ttft=  1.12  prompt_n=59      cache_n=64      pp=55      pred_n=400   tg=24.1   wall=17.68   gap_max=0.25  length
+  dconc6-s2                  ttft=  1.11  prompt_n=59      cache_n=64      pp=54      pred_n=400   tg=23.9   wall=17.81   gap_max=0.25  length
+  dconc6-s3                  ttft=  1.36  prompt_n=60      cache_n=64      pp=85      pred_n=400   tg=23.9   wall=18.06   gap_max=0.17  length
+  dconc6-s4                  ttft=  1.49  prompt_n=125     cache_n=0       pp=153     pred_n=400   tg=24.6   wall=17.69   gap_max=0.17  length
+  dconc6-s5                  ttft=  1.12  prompt_n=61      cache_n=64      pp=55      pred_n=400   tg=23.8   wall=17.91   gap_max=0.25  length
+  -> 6 потоков: 2400 ток, окно генерации 16.9 с, суммарно 141.9 ток/с, на поток 23.7
+== dconc: 7 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc7-s0                  ttft=  1.29  prompt_n=61      cache_n=64      pp=56      pred_n=400   tg=22.5   wall=19.00   gap_max=0.23  length
+  dconc7-s1                  ttft=  1.42  prompt_n=125     cache_n=0       pp=107     pred_n=400   tg=24.0   wall=18.02   gap_max=0.22  length
+  dconc7-s2                  ttft=  1.29  prompt_n=61      cache_n=64      pp=54      pred_n=400   tg=22.7   wall=18.83   gap_max=0.23  length
+  dconc7-s3                  ttft=  1.29  prompt_n=60      cache_n=64      pp=57      pred_n=400   tg=21.9   wall=19.49   gap_max=0.23  length
+  dconc7-s4                  ttft=  0.99  prompt_n=61      cache_n=64      pp=62      pred_n=400   tg=21.9   wall=19.22   gap_max=0.30  length
+  dconc7-s5                  ttft=  1.29  prompt_n=61      cache_n=64      pp=55      pred_n=400   tg=23.6   wall=18.19   gap_max=0.23  length
+  dconc7-s6                  ttft=  1.29  prompt_n=61      cache_n=64      pp=53      pred_n=400   tg=22.9   wall=18.73   gap_max=0.23  length
+  -> 7 потоков: 2800 ток, окно генерации 18.2 с, суммарно 153.6 ток/с, на поток 21.9
+== dconc: 8 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc8-s0                  ttft=  1.52  prompt_n=60      cache_n=64      pp=51      pred_n=400   tg=21.2   wall=20.31   gap_max=0.23  length
+  dconc8-s1                  ttft=  1.14  prompt_n=60      cache_n=64      pp=54      pred_n=400   tg=21.6   wall=19.65   gap_max=0.38  length
+  dconc8-s2                  ttft=  1.52  prompt_n=61      cache_n=64      pp=52      pred_n=400   tg=21.4   wall=20.17   gap_max=0.23  length
+  dconc8-s3                  ttft=  1.66  prompt_n=124     cache_n=0       pp=99      pred_n=400   tg=21.4   wall=20.32   gap_max=0.23  length
+  dconc8-s4                  ttft=  1.52  prompt_n=60      cache_n=64      pp=52      pred_n=400   tg=20.6   wall=20.87   gap_max=0.23  length
+  dconc8-s5                  ttft=  1.14  prompt_n=60      cache_n=64      pp=53      pred_n=400   tg=21.0   wall=20.17   gap_max=0.38  length
+  dconc8-s6                  ttft=  1.51  prompt_n=61      cache_n=64      pp=50      pred_n=400   tg=20.5   wall=20.96   gap_max=0.23  length
+  dconc8-s7                  ttft=  1.51  prompt_n=60      cache_n=64      pp=48      pred_n=400   tg=21.4   wall=20.17   gap_max=0.23  length
+  -> 8 потоков: 3200 ток, окно генерации 19.4 с, суммарно 164.6 ток/с, на поток 20.6
+===== сохранено: /home/user/flashnext-qsa/agentbench-mem-p8.json
+  [8 слотов, после 8 потоков] GTT: 75 GiB, RAM avail: 46 GiB, сбросов GPU: 0
+##### РУКА B: n-gram таблица резидентно в RAM (LAZY=off), 4 слота, MTP 2
+  [11:35:02] рука lazyoff: pid 1392003
+  идентичность: OK
+  [LAZY=off, после старта] GTT: 75 GiB, RAM avail: 26 GiB, сбросов GPU: 0
+===== agentbench mem-lazyoff 2026-12-10T11:35:03 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== single: короткий промпт ==
+  short-512                  ttft=  0.33  prompt_n=84      cache_n=13      pp=284     pred_n=512   tg=48.4   wall=10.89   gap_max=0.04  length
+== single: свежий промпт 8K ==
+  fresh-8K                   ttft=  5.81  prompt_n=6811    cache_n=13      pp=1182    pred_n=256   tg=57.2   wall=10.27   gap_max=0.04  length
+  followup-8K                ttft=  0.22  prompt_n=25      cache_n=7079    pp=123     pred_n=64    tg=53.7   wall=1.39    gap_max=0.04  stop
+== single: свежий промпт 32K ==
+  fresh-32K                  ttft= 29.81  prompt_n=31320   cache_n=0       pp=1057    pred_n=256   tg=54.9   wall=34.46   gap_max=0.06  length
+  followup-32K               ttft=  0.25  prompt_n=25      cache_n=31575   pp=113     pred_n=64    tg=54.7   wall=1.41    gap_max=0.05  length
+== single: свежий промпт 64K ==
+  fresh-64K                  ttft= 64.06  prompt_n=59414   cache_n=0       pp=933     pred_n=256   tg=54.4   wall=68.75   gap_max=0.05  length
+  followup-64K               ttft=  0.29  prompt_n=25      cache_n=59669   pp=106     pred_n=64    tg=50.7   wall=1.53    gap_max=0.05  length
+== single: свежий промпт 128K ==
+  fresh-128K                 ttft=122.70  prompt_n=101784  cache_n=64      pp=834     pred_n=256   tg=49.2   wall=127.88  gap_max=0.05  length
+  followup-128K              ttft=  0.34  prompt_n=25      cache_n=102103  pp=96      pred_n=64    tg=45.7   wall=1.72    gap_max=0.05  length
+== dconc: 1 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc1-s0                  ttft=  0.92  prompt_n=60      cache_n=64      pp=276     pred_n=400   tg=59.8   wall=7.58    gap_max=0.05  length
+  -> 1 потоков: 400 ток, окно генерации 6.7 с, суммарно 60.0 ток/с, на поток 60.0
+== dconc: 2 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc2-s0                  ttft=  0.51  prompt_n=60      cache_n=64      pp=133     pred_n=400   tg=45.2   wall=9.33    gap_max=0.07  length
+  dconc2-s1                  ttft=  0.51  prompt_n=60      cache_n=64      pp=138     pred_n=400   tg=45.2   wall=9.34    gap_max=0.07  length
+  -> 2 потоков: 800 ток, окно генерации 8.8 с, суммарно 90.6 ток/с, на поток 45.3
+== dconc: 3 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc3-s0                  ttft=  0.52  prompt_n=61      cache_n=64      pp=160     pred_n=400   tg=29.7   wall=13.96   gap_max=0.11  length
+  dconc3-s1                  ttft=  0.52  prompt_n=61      cache_n=64      pp=168     pred_n=400   tg=31.7   wall=13.11   gap_max=0.11  length
+  dconc3-s2                  ttft=  0.52  prompt_n=61      cache_n=64      pp=177     pred_n=400   tg=30.1   wall=13.77   gap_max=0.11  length
+  -> 3 потоков: 1200 ток, окно генерации 13.4 с, суммарно 89.3 ток/с, на поток 29.8
+== dconc: 4 потоков генерируют одновременно (короткий промпт, 400 токенов) ==
+  dconc4-s0                  ttft=  0.92  prompt_n=62      cache_n=64      pp=83      pred_n=400   tg=29.2   wall=14.59   gap_max=0.14  length
+  dconc4-s1                  ttft=  0.92  prompt_n=61      cache_n=64      pp=85      pred_n=400   tg=28.9   wall=14.70   gap_max=0.14  length
+  dconc4-s2                  ttft=  0.92  prompt_n=60      cache_n=64      pp=82      pred_n=400   tg=30.1   wall=14.20   gap_max=0.13  length
+  dconc4-s3                  ttft=  0.92  prompt_n=59      cache_n=64      pp=77      pred_n=400   tg=29.0   wall=14.67   gap_max=0.14  length
+  -> 4 потоков: 1600 ток, окно генерации 13.8 с, суммарно 116.1 ток/с, на поток 29.0
+===== сохранено: /home/user/flashnext-qsa/agentbench-mem-lazyoff.json
+  [LAZY=off, после замеров] GTT: 73 GiB, RAM avail: 21 GiB, сбросов GPU: 0
+##### РУКА C: порция чтения 4096 (-b/-ub), 4 слота, MTP 2
+  [11:40:47] рука ub4096: pid 1392320
+  идентичность: OK
+  [ub4096] GTT: 77 GiB, RAM avail: 45 GiB, сбросов GPU: 0
+===== agentbench mem-ub4096 2026-12-10T11:40:47 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 23.26  prompt_n=24538   cache_n=0       pp=1057    pred_n=256   tg=53.7   wall=28.01   gap_max=0.05  length
+  depth-32K-next             ttft=  0.25  prompt_n=32      cache_n=24793   pp=141     pred_n=124   tg=49.9   wall=2.72    gap_max=0.05  stop
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=128.05  prompt_n=101340  cache_n=13      pp=793     pred_n=256   tg=47.8   wall=133.39  gap_max=0.07  length
+  depth-128K-next            ttft=  0.35  prompt_n=32      cache_n=101608  pp=118     pred_n=128   tg=49.5   wall=2.92    gap_max=0.05  length
+== stall: 3 агентов генерируют, потом приходит 4-й со свежим промптом 64K ==
+  stall-gen0                 ttft=  1.37  prompt_n=34      cache_n=64      pp=57      pred_n=800   tg=9.3    wall=87.31   gap_max=5.33  length
+  stall-gen1                 ttft=  1.37  prompt_n=34      cache_n=64      pp=59      pred_n=800   tg=9.1    wall=88.83   gap_max=5.33  length
+  stall-gen2                 ttft=  1.49  prompt_n=85      cache_n=13      pp=115     pred_n=800   tg=9.2    wall=88.75   gap_max=5.33  length
+  stall-late64K              ttft= 61.51  prompt_n=55558   cache_n=13      pp=905     pred_n=64    tg=24.9   wall=64.04   gap_max=0.14  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-mem-ub4096.json
+##### РУКА D: порция чтения 1024, 4 слота, MTP 2
+  [11:45:16] рука ub1024: pid 1392596
+  идентичность: OK
+===== agentbench mem-ub1024 2026-12-10T11:45:16 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 23.44  prompt_n=24538   cache_n=0       pp=1049    pred_n=256   tg=55.2   wall=28.06   gap_max=0.05  length
+  depth-32K-next             ttft=  0.25  prompt_n=32      cache_n=24793   pp=141     pred_n=126   tg=51.4   wall=2.68    gap_max=0.05  stop
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=128.85  prompt_n=101341  cache_n=13      pp=788     pred_n=256   tg=51.5   wall=133.80  gap_max=0.07  length
+  depth-128K-next            ttft=  0.35  prompt_n=32      cache_n=101609  pp=119     pred_n=128   tg=48.2   wall=2.98    gap_max=0.05  length
+== stall: 3 агентов генерируют, потом приходит 4-й со свежим промптом 64K ==
+  stall-gen0                 ttft=  1.48  prompt_n=85      cache_n=13      pp=118     pred_n=800   tg=9.0    wall=90.55   gap_max=1.51  length
+  stall-gen1                 ttft=  1.37  prompt_n=34      cache_n=64      pp=59      pred_n=800   tg=8.9    wall=90.66   gap_max=1.51  length
+  stall-gen2                 ttft=  1.37  prompt_n=34      cache_n=64      pp=57      pred_n=800   tg=8.9    wall=91.00   gap_max=1.51  length
+  stall-late64K              ttft= 67.60  prompt_n=55558   cache_n=13      pp=823     pred_n=64    tg=25.9   wall=70.03   gap_max=0.13  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-mem-ub1024.json
+##### КОНТРОЛЬ: порция 2048 (как сейчас), тот же сценарий
+  [11:49:46] рука m2: pid 1392836
+  идентичность: OK
+===== agentbench mem-ub2048 2026-12-10T11:49:46 | build b13134-a32279c8b | slots 4 | n_ctx/slot 262144 | corpus 4247320 chars from 40 files
+== depth: свежий контекст 32K, один поток ==
+  depth-32K                  ttft= 22.51  prompt_n=24539   cache_n=0       pp=1092    pred_n=256   tg=54.2   wall=27.22   gap_max=0.05  length
+  depth-32K-next             ttft=  0.25  prompt_n=32      cache_n=24794   pp=141     pred_n=128   tg=51.4   wall=2.72    gap_max=0.05  length
+== depth: свежий контекст 128K, один поток ==
+  depth-128K                 ttft=123.70  prompt_n=101340  cache_n=13      pp=821     pred_n=256   tg=49.3   wall=128.87  gap_max=0.07  length
+  depth-128K-next            ttft=  0.34  prompt_n=32      cache_n=101608  pp=119     pred_n=128   tg=49.0   wall=2.94    gap_max=0.05  length
+== stall: 3 агентов генерируют, потом приходит 4-й со свежим промптом 64K ==
+  stall-gen0                 ttft=  1.39  prompt_n=34      cache_n=64      pp=59      pred_n=800   tg=9.3    wall=86.87   gap_max=2.77  length
+  stall-gen1                 ttft=  1.39  prompt_n=34      cache_n=64      pp=56      pred_n=800   tg=9.3    wall=87.33   gap_max=2.77  length
+  stall-gen2                 ttft=  1.50  prompt_n=85      cache_n=13      pp=117     pred_n=800   tg=9.2    wall=88.25   gap_max=2.77  length
+  stall-late64K              ttft= 62.92  prompt_n=55558   cache_n=13      pp=884     pred_n=64    tg=25.0   wall=65.44   gap_max=0.13  length
+===== сохранено: /home/user/flashnext-qsa/agentbench-mem-ub2048.json
+  [итог] GTT: 73 GiB, RAM avail: 43 GiB, сбросов GPU: 0
+##### DONE 2026-12-10T11:53:57+02:00

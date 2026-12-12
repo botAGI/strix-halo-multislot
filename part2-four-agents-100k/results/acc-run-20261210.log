@@ -1,0 +1,177 @@
+##### acc-run старт 2026-12-10T07:30:30+02:00
+918476f45cd735097dd436126e083be9fc62ec9e6c74e8d071640d53318c362d  /var/lib/agmind/models/qwen4-vk.sh
+22:# 2026-12-10: A/B-параметры (пусто = прежнее поведение): CACHE_RAM (МиБ, 0 = кэш промптов в RAM выключен),
+23:# KVK/KVV (тип кэша K/V, по умолчанию f16), LAZY=off (n-gram таблица 20 ГиБ резидентно в RAM), IDLE=0 (--no-cache-idle-slots), PAR (слотов, по умолчанию 4), CTX (всего токенов, по умолчанию 4x262144).
+24:[ -n "${CACHE_RAM:-}" ] && EXTRA+=(--cache-ram "$CACHE_RAM")
+25:[ "${IDLE:-1}" = 0 ] && EXTRA+=(--no-cache-idle-slots)
+30:  --parallel ${PAR:-4} --no-kv-unified --ctx-size ${CTX:-1048576} \
+31:  --lazy-mode ${LAZY:-on} \
+33:  --flash-attn on --cache-type-k ${KVK:-f16} --cache-type-v ${KVV:-f16} \
+##### РУКА 1: MTP выкл, Mesa 26
+  [07:30:40] рука m0: pid 1387802, VK_DRIVER_FILES=/opt/mesa-26.3.2/share/vulkan/icd.d/radeon_icd.x86_64.json
+  cmdline хвост:  
+  идентичность: OK
+===== accbench lp-m0-a 2026-12-10T07:30:40 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 381 tg=41.7 draft=None/None
+  lp[ 1] short  tokens= 384 tg=41.6 draft=None/None
+  lp[ 2] short  tokens= 381 tg=41.6 draft=None/None
+  lp[ 3] short  tokens= 378 tg=41.6 draft=None/None
+  lp[ 4] short  tokens= 381 tg=41.6 draft=None/None
+  lp[ 5] short  tokens= 378 tg=41.6 draft=None/None
+  lp[ 6] short  tokens= 122 tg=41.5 draft=None/None
+  lp[ 7] short  tokens= 201 tg=41.7 draft=None/None
+  lp[ 8] short  tokens= 349 tg=41.5 draft=None/None
+  lp[ 9] short  tokens= 384 tg=41.5 draft=None/None
+  lp[10] short  tokens= 384 tg=41.7 draft=None/None
+  lp[11] short  tokens= 384 tg=41.6 draft=None/None
+  lp[12] short  tokens= 384 tg=41.7 draft=None/None
+  lp[13] short  tokens= 347 tg=41.7 draft=None/None
+  lp[14] short  tokens= 383 tg=41.7 draft=None/None
+  lp[15] short  tokens= 380 tg=41.6 draft=None/None
+  lp[16] short  tokens= 262 tg=41.5 draft=None/None
+  lp[17] short  tokens= 380 tg=41.6 draft=None/None
+  lp[18] ctx8K  tokens= 384 tg=40.3 draft=None/None
+  lp[19] ctx16K tokens= 363 tg=39.5 draft=None/None
+  lp[20] ctx32K tokens= 384 tg=38.4 draft=None/None
+  lp[21] ctx8K  tokens= 384 tg=40.3 draft=None/None
+  lp[22] ctx16K tokens= 384 tg=39.7 draft=None/None
+  lp[23] ctx32K tokens= 384 tg=38.5 draft=None/None
+===== сохранено: /home/user/flashnext-qsa/acc-lp-m0-a.json
+===== accbench lp-m0-b 2026-12-10T07:35:43 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 382 tg=41.9 draft=None/None
+  lp[ 1] short  tokens= 384 tg=42.0 draft=None/None
+  lp[ 2] short  tokens= 381 tg=42.0 draft=None/None
+  lp[ 3] short  tokens= 378 tg=42.0 draft=None/None
+  lp[ 4] short  tokens= 381 tg=42.0 draft=None/None
+  lp[ 5] short  tokens= 378 tg=42.0 draft=None/None
+  lp[ 6] short  tokens=  83 tg=41.1 draft=None/None
+  lp[ 7] short  tokens= 201 tg=42.0 draft=None/None
+  lp[ 8] short  tokens= 349 tg=42.0 draft=None/None
+  lp[ 9] short  tokens= 384 tg=42.0 draft=None/None
+  lp[10] short  tokens= 384 tg=42.0 draft=None/None
+  lp[11] short  tokens= 384 tg=42.0 draft=None/None
+  lp[12] short  tokens= 384 tg=42.0 draft=None/None
+  lp[13] short  tokens= 347 tg=42.0 draft=None/None
+  lp[14] short  tokens= 383 tg=42.0 draft=None/None
+  lp[15] short  tokens= 380 tg=42.0 draft=None/None
+  lp[16] short  tokens= 262 tg=41.9 draft=None/None
+  lp[17] short  tokens= 380 tg=42.0 draft=None/None
+  lp[18] ctx8K  tokens= 384 tg=40.7 draft=None/None
+  lp[19] ctx16K tokens= 363 tg=39.9 draft=None/None
+  lp[20] ctx32K tokens= 384 tg=38.7 draft=None/None
+  lp[21] ctx8K  tokens= 384 tg=40.8 draft=None/None
+  lp[22] ctx16K tokens= 384 tg=40.2 draft=None/None
+  lp[23] ctx32K tokens= 384 tg=38.8 draft=None/None
+===== сохранено: /home/user/flashnext-qsa/acc-lp-m0-b.json
+===== accbench niah-m0 2026-12-10T07:39:15 | build b13134-a32279c8b | slots 4
+== niah 32K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=32799 cache_n=13 wall=32.9s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2049 cache_n=30764 wall=6.5s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=30765 wall=6.6s
+== niah 64K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=64607 cache_n=13 wall=69.4s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2049 cache_n=62572 wall=7.3s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2046 cache_n=62573 wall=7.2s
+== niah 128K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=109175 cache_n=13 wall=126.6s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=107140 wall=8.3s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2043 cache_n=107143 wall=8.1s
+== niah 192K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=174023 cache_n=13 wall=233.1s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2052 cache_n=171988 wall=9.9s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2040 cache_n=171992 wall=9.6s
+===== сохранено: /home/user/flashnext-qsa/acc-niah-m0.json
+===== accbench niahpar-m0 2026-12-10T07:48:00 | build b13134-a32279c8b | slots 4
+== niahpar: 4 агентов одновременно, у каждого свой стог ~120K и 16 своих иголок; вопрос: 8 своих + 2 несуществующих ==
+  агент 0: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=118883 время 530s
+  агент 1: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=109476 время 534s
+  агент 2: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=94059 время 533s
+  агент 3: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=112748 время 528s
+===== сохранено: /home/user/flashnext-qsa/acc-niahpar-m0.json
+  GTT: 67 GiB, RAM avail: 45 GiB, сбросов GPU: 0, рестартов: 0
+##### РУКА 2: MTP 2 (голова 1207), Mesa 26, кэш RAM по умолчанию
+  [07:57:06] рука m2: pid 1388248, VK_DRIVER_FILES=/opt/mesa-26.3.2/share/vulkan/icd.d/radeon_icd.x86_64.json
+  cmdline хвост:  --spec-type draft-mtp --model-draft /var/lib/agmind/models/qwen4-35b-a3b-ou/mtp-official-1207-Q8_0.gguf --spec-draft-n-max 2 
+  идентичность: OK
+===== accbench lp-m2 2026-12-10T07:57:06 | build b13134-a32279c8b | slots 4
+  lp[ 0] short  tokens= 382 tg=65.7 draft=244/277
+  lp[ 1] short  tokens= 384 tg=63.2 draft=238/290
+  lp[ 2] short  tokens= 381 tg=59.7 draft=227/310
+  lp[ 3] short  tokens= 380 tg=56.9 draft=221/322
+  lp[ 4] short  tokens= 383 tg=62.6 draft=236/291
+  lp[ 5] short  tokens= 382 tg=57.1 draft=220/324
+  lp[ 6] short  tokens=  88 tg=56.2 draft=50/74
+  lp[ 7] short  tokens= 184 tg=66.3 draft=117/134
+  lp[ 8] short  tokens= 359 tg=44.3 draft=157/402
+  lp[ 9] short  tokens= 384 tg=45.1 draft=168/428
+  lp[10] short  tokens= 384 tg=66.5 draft=248/270
+  lp[11] short  tokens= 379 tg=56.7 draft=218/328
+  lp[12] short  tokens= 384 tg=63.7 draft=241/282
+  lp[13] short  tokens= 349 tg=56.9 draft=219/326
+  lp[14] short  tokens= 384 tg=61.4 draft=232/302
+  lp[15] short  tokens= 380 tg=65.1 draft=242/280
+  lp[16] short  tokens= 334 tg=51.7 draft=174/318
+  lp[17] short  tokens= 384 tg=59.0 draft=227/310
+  lp[18] ctx8K  tokens= 384 tg=56.8 draft=225/316
+  lp[19] ctx16K tokens= 379 tg=60.9 draft=236/284
+  lp[20] ctx32K tokens= 384 tg=53.7 draft=221/322
+  lp[21] ctx8K  tokens= 384 tg=55.0 draft=220/324
+  lp[22] ctx16K tokens= 384 tg=57.6 draft=230/304
+  lp[23] ctx32K tokens= 384 tg=60.4 draft=243/280
+===== сохранено: /home/user/flashnext-qsa/acc-lp-m2.json
+===== accbench niah-m2 2026-12-10T08:01:20 | build b13134-a32279c8b | slots 4
+== niah 32K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=32799 cache_n=13 wall=34.2s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2049 cache_n=30764 wall=4.9s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=30765 wall=5.0s
+== niah 64K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=64607 cache_n=13 wall=75.0s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2049 cache_n=62572 wall=5.6s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2046 cache_n=62573 wall=5.5s
+== niah 128K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=109175 cache_n=13 wall=138.8s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2051 cache_n=107140 wall=6.4s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2043 cache_n=107143 wall=6.2s
+== niah 192K: 24 иголки, 3 вопроса по 8 (+2 несуществующих), рассуждения=off ==
+  q0: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=174023 cache_n=13 wall=258.5s
+  q1: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2052 cache_n=171988 wall=7.8s
+  q2: верно 8/8, неверно 0, без ответа 0; несуществующие: «нет» 2/2, выдумал 0 | prompt_n=2040 cache_n=171992 wall=7.6s
+===== сохранено: /home/user/flashnext-qsa/acc-niah-m2.json
+===== accbench niahpar-m2 2026-12-10T08:10:36 | build b13134-a32279c8b | slots 4
+== niahpar: 4 агентов одновременно, у каждого свой стог ~120K и 16 своих иголок; вопрос: 8 своих + 2 несуществующих ==
+  агент 0: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=118883 время 572s
+  агент 1: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=109476 время 457s
+  агент 2: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=94059 время 575s
+  агент 3: верно 8/8, неверно 0 (из них код ЧУЖОГО агента: 0), без ответа 0; несуществующие «нет» 2/2, выдумал 0 | prompt_n=112748 время 312s
+===== сохранено: /home/user/flashnext-qsa/acc-niahpar-m2.json
+== уровни рассуждений (Hermes шлёт medium?) ==
+  reasoning_effort=off      200 рассуждений симв: 0 | ответ: 2 + 2 = 4 | 
+  reasoning_effort=minimal  400 рассуждений симв: 0 | ответ:  | {'code': 400, 'message': 'reasoning_effort "minimal" is not supported by the chat template, supported levels: low, high, xhigh', 'type': 'invalid_request_error'
+  reasoning_effort=low      200 рассуждений симв: 41 | ответ: 4 | 
+  reasoning_effort=medium   400 рассуждений симв: 0 | ответ:  | {'code': 400, 'message': 'reasoning_effort "medium" is not supported by the chat template, supported levels: low, high, xhigh', 'type': 'invalid_request_error'}
+  reasoning_effort=high     200 рассуждений симв: 79 | ответ: **4**  If you were looking for something | 
+  reasoning_effort=xhigh    200 рассуждений симв: 100 | ответ: 2 + 2 = 4 | 
+===== accbench canary-m2-cr8 2026-12-10T08:20:23 | build b13134-a32279c8b | slots 4
+== canary: 6 разговоров на 4 потоков, контекст ~64K у каждого, 3 раундов ==
+  раунд 0: c0:ok(кэш 13/54865, 322s)  c1:ok(кэш 13/47675, 241s)  c2:ok(кэш 0/55440, 68s)  c3:ok(кэш 0/65838, 80s)  c4:ok(кэш 0/52184, 64s)  c5:ok(кэш 13/53807, 354s)
+  раунд 1: c0:ok(кэш 54900/54931, 80s)  c1:ok(кэш 47678/47709, 30s)  c2:ok(кэш 55441/55472, 20s)  c3:ok(кэш 13/65870, 80s)  c4:ok(кэш 52185/52216, 29s)  c5:ok(кэш 53810/53841, 80s)
+  раунд 2: c0:ok(кэш 13/54983, 122s)  c1:ok(кэш 47731/47762, 3s)  c2:ok(кэш 13/55523, 82s)  c3:ok(кэш 65891/65921, 3s)  c4:ok(кэш 52238/52269, 3s)  c5:ok(кэш 53862/53893, 3s)
+  раунд 3: c0:ok(кэш 55004/55035, 138s)  c1:ok(кэш 47784/47815, 29s)  c2:ok(кэш 13/55574, 88s)  c3:ok(кэш 13/65972, 138s)  c4:ok(кэш 52291/52322, 138s)  c5:ok(кэш 53914/53945, 20s)
+  ИТОГ canary: утечек чужого маркера 0, своих маркеров не назвал 0 из 18
+===== сохранено: /home/user/flashnext-qsa/acc-canary-m2-cr8.json
+  вытеснений из RAM-кэша за 15 мин: 30
+  GTT: 74 GiB, RAM avail: 39 GiB, сбросов GPU: 0, рестартов: 0
+##### РУКА 3: MTP 2, кэш промптов в RAM ВЫКЛЮЧЕН (--cache-ram 0), 4 слота: цена вытеснений
+  [08:32:11] рука m2cr0: pid 1388721, VK_DRIVER_FILES=/opt/mesa-26.3.2/share/vulkan/icd.d/radeon_icd.x86_64.json
+  cmdline хвост:  --spec-type draft-mtp --model-draft /var/lib/agmind/models/qwen4-35b-a3b-ou/mtp-official-1207-Q8_0.gguf --spec-draft-n-max 2 --cache-ram 0 
+  идентичность: OK
+===== accbench canary-m2-cr0 2026-12-10T08:32:11 | build b13134-a32279c8b | slots 4
+== canary: 6 разговоров на 4 потоков, контекст ~64K у каждого, 3 раундов ==
+  раунд 0: c0:ok(кэш 0/54865, 90s)  c1:ok(кэш 0/47675, 289s)  c2:ok(кэш 0/55440, 69s)  c3:ok(кэш 0/65838, 358s)  c4:ok(кэш 0/52184, 66s)  c5:ok(кэш 0/53807, 239s)
+  раунд 1: c0:ok(кэш 0/54931, 76s)  c1:ok(кэш 0/47709, 73s)  c2:ok(кэш 0/55472, 223s)  c3:ok(кэш 65839/65870, 223s)  c4:ok(кэш 0/52216, 131s)  c5:ok(кэш 53810/53841, 74s)
+  раунд 2: c0:ok(кэш 0/54983, 146s)  c1:ok(кэш 47731/47762, 18s)  c2:ok(кэш 0/55523, 84s)  c3:ok(кэш 0/65921, 215s)  c4:ok(кэш 52238/52269, 20s)  c5:ok(кэш 0/53893, 252s)
+  раунд 3: c0:ok(кэш 55004/55035, 79s)  c1:ok(кэш 0/47815, 72s)  c2:ok(кэш 0/55574, 109s)  c3:ok(кэш 65942/65972, 79s)  c4:ok(кэш 0/52322, 81s)  c5:ok(кэш 53914/53945, 79s)
+  ИТОГ canary: утечек чужого маркера 0, своих маркеров не назвал 0 из 18
+===== сохранено: /home/user/flashnext-qsa/acc-canary-m2-cr0.json
+  GTT: 75 GiB, RAM avail: 45 GiB, сбросов GPU: 0, рестартов: 0
+##### РУКА 3б: MTP 2, кэш RAM выключен, 6 слотов по 262144 (4 агента + 2 места под побочные запросы)
