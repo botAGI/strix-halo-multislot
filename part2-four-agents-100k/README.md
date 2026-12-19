@@ -23,7 +23,7 @@ the journal and are not ours.
 
 | Scenario | Result |
 |---|---|
-| 4 agents × 100–120K tokens each, MTP 2 | first load, TTFT for agents 1→4: 125 / 272 / 437 / 563 s; later turns: TTFT 3.7–4.7 s (median per agent); 12–14 tok/s per agent while all four write |
+| 4 agents × 100–120K tokens each, MTP 2 | first load, TTFT in launch order a0 / a1 / a2 / a3: 437 / 563 / 272 / 125 s; later turns: TTFT 3.7–4.7 s (median per agent); 12–14 tok/s per agent while all four write |
 | 90-minute soak, 4 agents, history 40K → ~180K, final config | 619 turns, 224 side requests, 736 tool calls, **0 errors**; turn TTFT after minute 10: median 3.1 s without thinking, 4.0 s with `high`; 12.3–12.4 tok/s per agent; markers 121 own / 0 foreign; 0 GPU resets |
 | One agent, depth ladder, MTP 2 | generation 55.2 tok/s at 24K, 48.8 at 101K, 49.4 at 176K, 43.7 at 221K; reading 1081 → 631 tok/s; next turn TTFT 0.26–0.45 s up to 176K |
 | Short context, 1 / 2 / 3 / 4 streams, MTP 2 | 57–62 / 45–48 / 32–33 / 29.5 tok/s per stream (118 in total at 4) |
@@ -33,6 +33,8 @@ the journal and are not ours.
 | GSM8K (150) and MMLU-Pro (140), no MTP vs MTP 2 | 148 vs 147 and 115 vs 114; McNemar p = 1.00 for both |
 | Reboot | 39 s from the reboot command to a listening model; token-level output bit-identical to the morning reference (24/24) |
 | Memory, 6 × 262,144 with MTP 2 | GTT 94 GiB, about 9.5 GiB per slot; 22–28 GiB of RAM free |
+
+**Correction (2026-12-19):** We mislabeled first-load TTFTs sorted from shortest to longest as launch order. The measurements are unchanged. Source: `turns[0].ttft`; launch order: `t_rel - wall`.
 
 ## Final configuration
 
